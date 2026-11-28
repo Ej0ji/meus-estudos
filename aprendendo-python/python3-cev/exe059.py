@@ -1,4 +1,4 @@
-# Exercício 58 - Aula 14
+# Exercício 59 - Aula 14
 # Utilize as aspas triplas (''' ''') ou hashtag (#) para comentar e testar cada comando linha a linha.
 
 # Criar um programa que leia dois valores e mostre um menu na tela seu programa deverá realizar a operação solicitada em cada caso:
