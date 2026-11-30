@@ -23,8 +23,6 @@ while qtd_termos != 0:
 
     r = float(input('\nAgora, o valor da razão (algum número racional) desta P.A.: '))
 
-    
-
     lista_pa = [a]
 
 # -----------------------------------------------------------------------------------

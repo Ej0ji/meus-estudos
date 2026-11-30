@@ -26,7 +26,7 @@ while qtd_n_elementos_fib > 0:
     # iteração 1: lista recebe primeiro elemento Fibonacci = 0
     if i == 1:
         lista_fib.append(0)
-    # iteração 1: lista recebe primeiro elemento Fibonacci = 0
+    # iteração 2: lista recebe primeiro elemento Fibonacci = 0
     elif i == 2:
         lista_fib.append(1)
     # iteração 3 em diante: lista recebe o terceiro elemento Fibonacci = soma do elemento do penúltimo indice com o do antepenúltimo indice em relação ao indice atual.
