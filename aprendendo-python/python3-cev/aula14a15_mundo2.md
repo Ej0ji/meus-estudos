@@ -13,6 +13,11 @@
     - [Combinando `while` com Condicionais](#combinando-while-com-condicionais)
   - [Comparação entre `for` e `while`](#comparação-entre-for-e-while)
   - [Relação com os Exercícios 57 a 65](#relação-com-os-exercícios-57-a-65)
+- [Aula 15 - Interrompendo Repetições `while` + Exercícios 66 a 71](#aula-15---interrompendo-repetições-while--exercícios-66-a-71)
+  - [Interrompendo um Laço com `break`](#interrompendo-um-laço-com-break)
+  - [Laços Infinitos com `while True`](#laços-infinitos-com-while-true)
+  - [F-strings: Formatação de Strings](#f-strings-formatação-de-strings)
+  - [Relação com os Exercícios 66 a 71](#relação-com-os-exercícios-66-a-71)
 
 ---
 ## Aula 14 - Estruturas de Repetição (Parte 2) + Exercícios 57 a 65
@@ -148,6 +153,91 @@ Os exercícios a seguir colocam em prática o uso do `while` em situações vari
 - <a href="exe063.py">Exercício 63 - Sequência de Fibonacci v1.0</a>
 - <a href="exe064.py">Exercício 64 - Tratando Vários Valores v1.0</a>
 - <a href="exe065.py">Exercício 65 - Maior e Menor Valores</a>
+
+---
+## Aula 15 - Interrompendo Repetições `while` + Exercícios 66 a 71
+
+Nesta aula, o foco é aprender a interromper uma repetição quando uma condição de saída for atingida, mesmo quando não sabemos antecipadamente quantas vezes o laço precisará executar. Também é apresentada a sintaxe de *f-strings*, uma forma prática de inserir valores e expressões dentro de textos.
+
+---
+### Interrompendo um Laço com `break`
+
+Em alguns problemas, não há um número fixo de repetições. O programa continua trabalhando até que uma situação específica aconteça. A instrução `break` encerra imediatamente o laço em que está e transfere a execução para a primeira linha depois dele.
+
+```Python
+contador = 0
+
+while True:
+    numero = int(input('Digite um número (0 para encerrar): '))
+
+    if numero == 0:
+        break
+
+    contador += 1
+
+print('Foram informados {} números.'.format(contador))
+```
+
+Quando o usuário digita `0`, o `break` termina a repetição. Como a verificação acontece antes do incremento, o valor usado para encerrar não é contabilizado.
+
+---
+### Laços Infinitos com `while True`
+
+Uma condição constante como `True` faz com que o `while` continue repetindo. Esse padrão é conhecido como laço infinito e pode ser útil quando a condição de saída é avaliada dentro do bloco, junto com as ações que o programa executa.
+
+O uso de `while True` deve vir acompanhado de uma saída, normalmente por meio de `break`. Sem essa condição, o programa continuará executando o laço:
+
+```Python
+soma = 0
+quantidade = 0
+
+while True:
+    valor = int(input('Digite um valor (999 para encerrar): '))
+
+    if valor == 999:
+        break
+
+    soma += valor
+    quantidade += 1
+
+print(f'Você digitou {quantidade} valores e a soma foi {soma}.')
+```
+
+O número `999` funciona como condição de parada e não é adicionado à soma nem à quantidade. A posição do `break` é importante: primeiro verificamos se o valor encerra o programa e só depois processamos os demais valores.
+
+---
+### F-strings: Formatação de Strings
+
+As *f-strings* permitem inserir variáveis e expressões diretamente em uma string. Para utilizá-las, coloque a letra `f` antes das aspas e escreva, entre chaves (`{}`), o valor que deseja exibir:
+
+```Python
+nome = 'Ana'
+idade = 20
+
+print(f'{nome} tem {idade} anos.')
+print(f'Daqui a um ano, terá {idade + 1} anos.')
+```
+
+Também é possível controlar a apresentação de números. Por exemplo, `:.2f` formata um valor real com duas casas decimais:
+
+```Python
+preco = 19.9
+print(f'Preço: R$ {preco:.2f}')
+```
+
+F-strings são uma alternativa concisa ao método `.format()` e facilitam a leitura quando uma mensagem combina texto com valores calculados.
+
+---
+### Relação com os Exercícios 66 a 71
+
+Os exercícios desta aula permitem praticar repetições cujo encerramento depende dos dados ou de uma condição encontrada durante a execução. Use `break` com atenção para encerrar o laço no momento correto e evite processar o valor que serve apenas como condição de parada. As f-strings também podem ser usadas para apresentar resultados de forma clara.
+
+- <a href="exe066.py">Exercício 66</a>
+- <a href="exe067.py">Exercício 67</a>
+- <a href="exe068.py">Exercício 68</a>
+- <a href="exe069.py">Exercício 69</a>
+- <a href="exe070.py">Exercício 70</a>
+- <a href="exe071.py">Exercício 71</a>
 
 ---
 Ir para: <a href="aula12a13_mundo2">Mundo 2 - Aula 12 a 13</a>
