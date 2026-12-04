@@ -1,4 +1,4 @@
-# # Exercício 67 - Aula 15
+# Exercício 67 - Aula 15
 # Utilize as aspas triplas (''' ''') ou hashtag (#) para comentar e testar cada comando linha a linha.
 
 # Fazer um programa que mostre a tabuada de vários números, um de cada vez, para cada valor digitado pelo usuário. O programa será interrompido quando o número solicitado for negativo.
