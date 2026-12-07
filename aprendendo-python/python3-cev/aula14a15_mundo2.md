@@ -22,7 +22,6 @@
 ---
 ## Aula 14 - Estruturas de Repetição (Parte 2) + Exercícios 57 a 65
 
----
 ### Introdução ao Laço `while`
 
 Na aula anterior, estudamos o laço `for`, indicado principalmente para situações em que o número de repetições ou o intervalo já é conhecido. Nesta aula, continuaremos o estudo das estruturas de repetição com o `while`, que executa um bloco de código enquanto uma condição lógica for verdadeira.
@@ -240,4 +239,6 @@ Os exercícios desta aula permitem praticar repetições cujo encerramento depen
 - <a href="exe071.py">Exercício 71</a>
 
 ---
-Ir para: <a href="aula12a13_mundo2">Mundo 2 - Aula 12 a 13</a>
+---
+
+**Navegação:** <a href="aula12a13_mundo2.md">← Aula anterior - Mundo 2 - Aula 12 a 13</a> | <a href="aula16a17_mundo3.md">Próxima aula - Mundo 3 - Aula 16 a 17 →</a>
