@@ -704,4 +704,6 @@ Para aprofundamento prático, verifique os exercícios a seguir:
 Trabalhamos com exercícios que ajudam a consolidar o uso de índices, fatiamento, métodos de análise e transformação de textos. Eles permitem que os estudantes pratiquem a manipulação de *strings* de forma gradual e objetiva.
 
 ---
-Ir para: <a href="aula10a11_mundo1">Aula 10 a 11</a>
+---
+
+**Navegação:** <a href="aula04a06_mundo1.md">← Aula anterior - Aula 4 a 6</a> | <a href="aula10a11_mundo1.md">Próxima aula - Aula 10 a 11 →</a>

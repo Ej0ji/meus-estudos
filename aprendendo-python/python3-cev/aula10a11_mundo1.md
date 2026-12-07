@@ -268,4 +268,6 @@ O exercício final do mundo 1 do curso de Python é uma revisão completa de tod
 - <a href="exe035.py">Exercício 35</a>
 
 ---
-Ir para: <a href="aula12a13_mundo2">Mundo 2 - Aula 12 a 13</a>
+---
+
+**Navegação:** <a href="aula07a09_mundo1.md">← Aula anterior - Aula 7 a 9</a> | <a href="aula12a13_mundo2.md">Próxima aula - Mundo 2 - Aula 12 a 13 →</a>

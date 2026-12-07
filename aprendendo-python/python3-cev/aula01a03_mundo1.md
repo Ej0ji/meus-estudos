@@ -108,7 +108,9 @@ E para obter os requisitos acima, basta seguir o passo-a-passo de instalação c
 
 ---
 
-Ir para: <a href="aula04a06_mundo1">Aula 4 a 6</a>
+---
+
+**Navegação:** <a href="aula04a06_mundo1.md">Próxima aula - Aula 4 a 6 →</a>
 
 
 

@@ -232,4 +232,6 @@ Da indentação: Um `print()` alinhado de forma equivocada mudará o comportamen
 E atenção aos sinais vitais do Python: Esquecer os dois pontos (:) no final do comando for consiste no erro mais comum para quem está começando.
 
 ---
-Ir para: <a href="aula14a15_mundo2">Mundo 2 - Aula 14 a 15</a>
+---
+
+**Navegação:** <a href="aula10a11_mundo1.md">← Aula anterior - Mundo 1 - Aula 10 a 11</a> | <a href="aula14a15_mundo2.md">Próxima aula - Mundo 2 - Aula 14 a 15 →</a>

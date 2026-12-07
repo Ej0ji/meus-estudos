@@ -269,4 +269,6 @@ Para aprofundamento prático, consulte:
 Esses exercícios ajudam a consolidar o uso de entrada e saída de dados, além de introduzir noções básicas de manipulação de tipos e transformação de valores. Eles são importantes porque mostram como o Python pode receber informações do usuário e tratá-las de formas diferentes, dependendo do contexto do problema.
 
 ---
-Ir para: <a href="aula07a09_mundo1">Aula 7 a 9</a>
+---
+
+**Navegação:** <a href="aula01a03_mundo1.md">← Aula anterior - Aula 1 a 3</a> | <a href="aula07a09_mundo1.md">Próxima aula - Aula 7 a 9 →</a>

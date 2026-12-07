@@ -294,4 +294,5 @@ Ao resolver os exercícios, pratique:
 - diferença entre tuplas, listas e strings.
 
 ---
-Ir para: <a href="aula18a19_mundo3.md">Mundo 3 - Aula 18 a 19</a>
+
+**Navegação:** <a href="aula14a15_mundo2.md">← Aula anterior - Mundo 2 - Aula 14 a 15</a> | <a href="aula18a19_mundo3.md">Próxima aula - Mundo 3 - Aula 18 a 19 →</a>
