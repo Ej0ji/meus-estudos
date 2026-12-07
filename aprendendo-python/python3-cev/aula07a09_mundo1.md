@@ -706,4 +706,4 @@ Trabalhamos com exercícios que ajudam a consolidar o uso de índices, fatiament
 ---
 ---
 
-**Navegação:** <a href="aula04a06_mundo1.md">← Aula anterior - Aula 4 a 6</a> | <a href="aula10a11_mundo1.md">Próxima aula - Aula 10 a 11 →</a>
+**Navegação:** <a href="aula04a06_mundo1.md">← Aula anterior - Mundo 1 - Aula 4 a 6</a> | <a href="aula10a11_mundo1.md">Próxima aula - Mundo 1 - Aula 10 a 11 →</a>

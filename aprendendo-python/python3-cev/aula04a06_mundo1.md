@@ -271,4 +271,4 @@ Esses exercícios ajudam a consolidar o uso de entrada e saída de dados, além 
 ---
 ---
 
-**Navegação:** <a href="aula01a03_mundo1.md">← Aula anterior - Aula 1 a 3</a> | <a href="aula07a09_mundo1.md">Próxima aula - Aula 7 a 9 →</a>
+**Navegação:** <a href="aula01a03_mundo1.md">← Aula anterior - Mundo 1 - Aula 1 a 3</a> | <a href="aula07a09_mundo1.md">Próxima aula - Mundo 1 - Aula 7 a 9 →</a>
