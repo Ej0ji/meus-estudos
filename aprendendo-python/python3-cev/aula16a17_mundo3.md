@@ -178,6 +178,8 @@ for posicao, item in enumerate(lanche):
     print(f'Na posição {posicao}, temos {item}')
 ```
 
+> **Observação:** quando usamos dois itens antes do `in`, como `for posicao, item in enumerate(lanche):`, a função `enumerate()` entrega, a cada repetição, uma tupla com a posição e o elemento. O primeiro item (`posicao`) recebe o índice e o segundo (`item`) recebe o valor correspondente.
+
 ---
 
 ### Métodos e Operações Úteis
