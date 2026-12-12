@@ -23,7 +23,7 @@ for indice_palavra in range(len(tupla_palavras)):
     print(f'Vogais:', end=' ')
 
     for i in range(len(tupla_palavras[indice_palavra])):
-        if tupla_palavras[indice_palavra][i] in 'aeiou':
+        if (tupla_palavras[indice_palavra][i]).lower() in 'aeiou':
             print(tupla_palavras[indice_palavra][i], end=' ')
 
     print()
