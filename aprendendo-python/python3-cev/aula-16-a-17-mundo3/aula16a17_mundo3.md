@@ -1,4 +1,4 @@
-# Aula 16 do Curso Python 3 - Mundo 3
+# Aula 16 a 17 do Curso Python 3 - Mundo 3
 
 ## Sumário
 
@@ -11,6 +11,17 @@
   - [Métodos e Operações Úteis](#métodos-e-operações-úteis)
   - [Imutabilidade das Tuplas](#imutabilidade-das-tuplas)
   - [Relação com os Exercícios 72 a 77](#relação-com-os-exercícios-72-a-77)
+- [Aula 17 - Listas (Parte 1)](#aula-17---listas-parte-1)
+  - [O Conceito de Lista](#o-conceito-de-lista)
+  - [Criação de Listas](#criação-de-listas)
+  - [Indexação e Fatiamento](#indexação-e-fatiamento-1)
+  - [Percorrendo uma Lista](#percorrendo-uma-lista)
+  - [Adicionando Elementos](#adicionando-elementos)
+  - [Removendo Elementos](#removendo-elementos)
+  - [Ordenando e Analisando Listas](#ordenando-e-analisando-listas)
+  - [Copiando Listas](#copiando-listas)
+  - [Listas ou Tuplas](#listas-ou-tuplas)
+  - [Relação com os Exercícios 78 a 83](#relação-com-os-exercícios-78-a-83)
 
 ---
 
@@ -294,6 +305,302 @@ Ao resolver os exercícios, pratique:
 - fatiamento e ordenação;
 - identificação de elementos e posições;
 - diferença entre tuplas, listas e strings.
+
+---
+
+## Aula 17 - Listas (Parte 1)
+
+Nesta aula, estudamos as **listas**, outra variável composta do Python. Diferentemente das tuplas, as listas são **mutáveis**: seus elementos podem ser adicionados, removidos, substituídos ou reorganizados depois da criação.
+
+> Vídeo de referência: [Curso Python #17 - Listas (Parte 1)](https://youtu.be/N1hTsbW50eM?si=l3GSf4WZOi19y_M1)
+
+### O Conceito de Lista
+
+Uma lista representa uma sequência ordenada de valores. Ela pode conter números, textos, valores lógicos ou dados misturados:
+
+```python
+lista = [2, 5, 9, 1]
+```
+
+Assim como nas tuplas, o primeiro elemento está na posição `0`. As listas são escritas com **colchetes** (`[]`) e os elementos são separados por vírgulas.
+
+Uma lista vazia pode ser criada com `[]`:
+
+```python
+valores = []
+```
+
+---
+
+### Criação de Listas
+
+É possível criar uma lista diretamente:
+
+```python
+nomes = ['Ana', 'Bruno', 'Carla']
+numeros = [1, 2, 3, 4, 5]
+dados = ['Maria', 25, 1.68, True]
+```
+
+Também podemos criar uma lista a partir de uma sequência produzida pelo `range()`:
+
+```python
+valores = list(range(4, 11, 2))
+print(valores)  # [4, 6, 8, 10]
+```
+
+O conteúdo inicial de uma lista pode ser preenchido por uma entrada do usuário:
+
+```python
+valores = []
+
+for contador in range(0, 5):
+    valores.append(int(input('Digite um valor: ')))
+
+print(valores)
+```
+
+---
+
+### Indexação e Fatiamento
+
+Os elementos de uma lista podem ser acessados pelos índices positivos ou negativos:
+
+```python
+valores = [8, 2, 5, 4, 9]
+
+print(valores[0])   # 8
+print(valores[2])   # 5
+print(valores[-1])  # 9
+print(valores[-2])  # 4
+```
+
+Os índices negativos começam pelo último elemento: `-1` representa o último, `-2` representa o penúltimo e assim por diante.
+
+Também podemos obter partes da lista por fatiamento:
+
+```python
+print(valores[1:3])   # [2, 5]
+print(valores[:3])    # [8, 2, 5]
+print(valores[2:])    # [5, 4, 9]
+print(valores[::2])   # [8, 5, 9]
+print(valores[::-1])  # [9, 4, 5, 2, 8]
+```
+
+As posições podem ser alteradas diretamente:
+
+```python
+valores = [8, 2, 5, 4, 9]
+valores[2] = 3
+print(valores)  # [8, 2, 3, 4, 9]
+```
+
+---
+
+### Percorrendo uma Lista
+
+Para mostrar apenas os elementos:
+
+```python
+valores = [8, 2, 5, 4, 9]
+
+for valor in valores:
+    print(valor)
+```
+
+Para percorrer também as posições:
+
+```python
+for posicao, valor in enumerate(valores):
+    print(f'Na posição {posicao}, encontramos o valor {valor}')
+```
+
+A função `len()` informa a quantidade de elementos:
+
+```python
+print(len(valores))  # 5
+```
+
+---
+
+### Adicionando Elementos
+
+O método `append()` adiciona um elemento ao final da lista:
+
+```python
+valores = [8, 2, 5]
+valores.append(7)
+print(valores)  # [8, 2, 5, 7]
+```
+
+O método `insert()` recebe a posição e o valor que serão inseridos:
+
+```python
+valores.insert(1, 10)
+print(valores)  # [8, 10, 2, 5, 7]
+```
+
+Ao inserir em uma posição já ocupada, o elemento anterior e os seguintes são deslocados para a direita. O `append()` sempre adiciona no final.
+
+---
+
+### Removendo Elementos
+
+O comando `del` remove um elemento pela posição:
+
+```python
+valores = [8, 2, 5, 7]
+del valores[2]
+print(valores)  # [8, 2, 7]
+```
+
+Também é possível remover a última posição do `del`:
+
+```python
+del valores[-1]
+print(valores)
+```
+
+O método `pop()` remove e retorna o elemento indicado:
+
+```python
+valores = [8, 2, 5, 7]
+print(valores.pop())   # 7
+print(valores)         # [8, 2, 5]
+```
+
+Sem índice, `pop()` remove o último elemento. Informando uma posição, é possível remover outro elemento:
+
+```python
+valores.pop(1)
+print(valores)  # [8, 5]
+```
+
+Já o método `remove()` recebe o **valor** e remove a primeira ocorrência encontrada:
+
+```python
+valores = [8, 2, 5, 2]
+valores.remove(2)
+print(valores)  # [8, 5, 2]
+```
+
+Para evitar um erro ao remover um valor que pode não existir, é possível verificar antes com `in`:
+
+```python
+if 2 in valores:
+    valores.remove(2)
+```
+
+---
+
+### Ordenando e Analisando Listas
+
+O método `sort()` organiza os elementos dentro da própria lista:
+
+```python
+valores = [8, 2, 5, 4, 9]
+
+valores.sort()
+print(valores)  # [2, 4, 5, 8, 9]
+
+valores.sort(reverse=True)
+print(valores)  # [9, 8, 5, 4, 2]
+```
+
+Ao contrário de `sort()`, a função `sorted()` retorna uma nova lista ordenada sem alterar diretamente a original:
+
+```python
+valores = [8, 2, 5]
+nova_lista = sorted(valores)
+
+print(valores)      # [8, 2, 5]
+print(nova_lista)   # [2, 5, 8]
+```
+
+Os métodos e funções úteis nesta parte da aula incluem:
+
+| Recurso | Uso |
+|---|---|
+| `len(lista)` | Quantidade de elementos |
+| `lista.append(valor)` | Adiciona um elemento no final |
+| `lista.insert(posicao, valor)` | Insere em uma posição específica |
+| `lista.pop()` | Remove e retorna o último elemento |
+| `lista.pop(posicao)` | Remove e retorna o elemento da posição |
+| `lista.remove(valor)` | Remove a primeira ocorrência do valor |
+| `lista.sort()` | Ordena a lista em ordem crescente |
+| `lista.sort(reverse=True)` | Ordena a lista em ordem decrescente |
+| `valor in lista` | Verifica se o valor existe na lista |
+| `lista.index(valor)` | Retorna a primeira posição encontrada |
+
+---
+
+### Copiando Listas
+
+Não devemos atribuir uma lista a outra variável usando apenas `=`, pois ambas passarão a apontar para os mesmos dados:
+
+```python
+lista_a = [2, 3, 4]
+lista_b = lista_a
+lista_b[0] = 99
+
+print(lista_a)  # [99, 3, 4]
+print(lista_b)  # [99, 3, 4]
+```
+
+Para criar uma cópia independente, podemos utilizar o fatiamento completo:
+
+```python
+lista_a = [2, 3, 4]
+lista_b = lista_a[:]
+
+lista_b[0] = 99
+
+print(lista_a)  # [2, 3, 4]
+print(lista_b)  # [99, 3, 4]
+```
+
+Outro recurso de cópia é o método `copy()`:
+
+```python
+lista_b = lista_a.copy()
+```
+
+---
+
+### Listas ou Tuplas
+
+| Característica | Lista | Tupla |
+|---|---|---|
+| Sintaxe | `[item1, item2]` | `(item1, item2)` |
+| Pode ser alterada | Sim | Não |
+| Uso comum | Coleções dinâmicas | Dados fixos |
+| Métodos principais | `append()`, `insert()`, `pop()`, `remove()`, `sort()` | `count()`, `index()` |
+
+Antes de escolher uma estrutura, considere se os dados precisarão mudar durante a execução do programa.
+
+---
+
+### Relação com os Exercícios 78 a 83
+
+Nesta etapa da aula, pratique especialmente:
+
+- criação e preenchimento de listas;
+- uso de índices positivos e negativos;
+- utilização de `append()` e `insert()` para adicionar elementos;
+- uso de `del`, `pop()` e `remove()` para retirar elementos;
+- ordenação com `sort()` e `sorted()`;
+- percorrimento de listas com `for` e `enumerate()`;
+- cópia independente de uma lista;
+- diferença entre listas mutáveis e tuplas imutáveis.
+
+Para aprofundamento prático, consulte:
+
+- <a href="./exe078.py">Exercício 78</a>
+- <a href="./exe079.py">Exercício 79</a>
+- <a href="./exe080.py">Exercício 80</a>
+- <a href="./exe081.py">Exercício 81</a>
+- <a href="./exe082.py">Exercício 82</a>
+- <a href="./exe083.py">Exercício 83</a>
 
 ---
 
