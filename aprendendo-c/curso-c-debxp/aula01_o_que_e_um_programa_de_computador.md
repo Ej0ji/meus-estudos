@@ -1,5 +1,7 @@
 # Aula 1 - O que é um Programa de Computador
 
+**Navegação:** [Índice do curso](README.md) · Aula anterior: nenhuma · [Próxima aula](aula02_a_linguagem_c.md)
+
 ## Sumário
 
 - [O que é um Programa de Computador](#o-que-é-um-programa-de-computador)
@@ -122,3 +124,7 @@ Para que isso funcione, o programa precisa:
 - Ser armazenado e executado pela máquina.
 
 A linguagem C oferece uma forma de escrever esse código fonte com abstrações mais próximas da lógica humana. Nas próximas aulas, veremos os compiladores e o ambiente necessários para criar e executar os primeiros programas em C.
+
+---
+
+**Navegação:** [← Índice do curso](README.md) · [Próxima aula →](aula02_a_linguagem_c.md)
