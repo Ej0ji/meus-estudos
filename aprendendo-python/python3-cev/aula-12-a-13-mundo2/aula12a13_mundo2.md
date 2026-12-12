@@ -14,6 +14,8 @@
 ---
 ## Aula 12 - Condições (Parte 2) + Exercícios 36 a 45
 
+> Vídeo de referência: [Curso Python #012 - Condições Aninhadas](https://youtu.be/j9bYDjaAYzw)
+
 ### Introdução ao Mundo 2 do Curso de Python 3
 
 Aqui damos início a segunda parte deste curso, o **Mundo 2**. Neste novo módulo, exploraremos as estruturas de controle que permitem criar programas mais complexos, dinâmicos e inteligentes.
@@ -138,6 +140,8 @@ Os exercícios acima mostram na prática como criar estruturas condicionais em c
 
 ---
 ## Aula 13 - Estruturas de Repetição (Parte 1) + Exercícios 46 a 56
+
+> Vídeo de referência: [Curso Python #013 - Estrutura de repetição for](https://youtu.be/cL4YDtFnCt4)
 
 ### Introdução a Estruturas de Repetição
 

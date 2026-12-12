@@ -16,6 +16,8 @@
 ---
 ## Aula 10 - Condições (Parte 1) + Exercícios 27 a 34
 
+> Vídeo de referência: [Curso Python #10 - Condições (Parte 1)](https://youtu.be/K10u3XIf1-Q)
+
 ### Introdução a Estruturas Condicionais
 
 Até este momento da nossa jornada em Python, todos os programas que construímos funcionam como uma linha de produção industrial: rígidos, lineares e previsíveis (os quais podemos chamar de códigos com estruturas sequenciais).
@@ -140,6 +142,8 @@ Os exercícios desta aula, englobam o conceito de estruturas condicionais, mescl
 
 ---
 ## Aula 11 - Cores no Terminal
+
+> Vídeo de referência: [Curso Python #11 - Cores no Terminal](https://youtu.be/0hBIhkcA8O8)
 
 ### Introdução: O Toque de Estética no Mundo dos Fundamentos
 

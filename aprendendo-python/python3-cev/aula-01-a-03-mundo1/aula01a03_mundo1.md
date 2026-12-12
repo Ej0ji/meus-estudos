@@ -13,6 +13,8 @@
 ---
 ## Aula 1 - Seja um Programador!
 
+> Vídeo de referência: [Curso Python #01 - Seja um Programador](https://youtu.be/S9uPNppGsGo)
+
 ### O Que é Ser um Programador?
 
 Ser um programador nada mais é, do que ser uma pessoa que soluciona problemas passo-a-passo de forma lógica, quebrando os problemas em partes menores, utilizando ferramentas e linguagens digitais para tal, isto é, comunicar-se com máquinas utilizando linguagens que estas entendem. Para que assim sigam instruções lógicas definidas pelo programador e realizem processamentos afim de solucionar algo.
@@ -22,6 +24,8 @@ Não é preciso nenhum conhecimento prévio avançado em matemática, inglês, f
 Programar é um percurso de evolução, onde podemos evoluir nossas habilidades lógicas, de organização, criativas e colaborativas!
 
 ## Aula 2 - Para que Serve Python?
+
+> Vídeo de referência: [Curso Python #02 - Para que serve o Python?](https://youtu.be/Mp0vhMDI7fA)
 
 ### De Onde Vem o Python?
 
@@ -76,6 +80,8 @@ Esta vem a ser uma linguagem, que com essas diferentes caracteristicas, apta par
 - 🎮 Áreas diversas como desenvolvimento de jogos, computação gráfica, scripts e automações.
 
 ## Aula 3 - Instalando Python
+
+> Vídeo de referência: [Curso Python #03 - Instalando o Python3 e o IDLE](https://youtu.be/VuKvR1J2LQE)
 
 Como visto na aula 1, para um programador conseguir passar instruções e se comunicar com máquinas processadoras, o mesmo necessita de uma linguagem para ser a mediação entre a comunicação humana e máquina. Uma vez que, um utiliza verbos e textos, a outra utiliza zeros e uns. Essa é a **linguagem de programação**
 

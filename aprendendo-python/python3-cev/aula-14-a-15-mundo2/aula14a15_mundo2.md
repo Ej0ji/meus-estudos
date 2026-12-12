@@ -22,6 +22,8 @@
 ---
 ## Aula 14 - Estruturas de Repetição (Parte 2) + Exercícios 57 a 65
 
+> Vídeo de referência: [Curso Python #014 - Estrutura de repetição while](https://youtu.be/LH6OIn2lBaI)
+
 ### Introdução ao Laço `while`
 
 Na aula anterior, estudamos o laço `for`, indicado principalmente para situações em que o número de repetições ou o intervalo já é conhecido. Nesta aula, continuaremos o estudo das estruturas de repetição com o `while`, que executa um bloco de código enquanto uma condição lógica for verdadeira.
@@ -155,6 +157,8 @@ Os exercícios a seguir colocam em prática o uso do `while` em situações vari
 
 ---
 ## Aula 15 - Interrompendo Repetições `while` + Exercícios 66 a 71
+
+> Vídeo de referência: [Curso Python #15 - Interrompendo repetições while](https://youtu.be/1OFp_-R2B2A)
 
 Nesta aula, o foco é aprender a interromper uma repetição quando uma condição de saída for atingida, mesmo quando não sabemos antecipadamente quantas vezes o laço precisará executar. Também é apresentada a sintaxe de *f-strings*, uma forma prática de inserir valores e expressões dentro de textos.
 

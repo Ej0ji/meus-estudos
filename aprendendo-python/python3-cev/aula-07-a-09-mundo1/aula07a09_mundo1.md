@@ -29,6 +29,8 @@
 ---
 ## Aula 7 - Operadores Aritméticos + Formatação Avançada de `Print()` + Exercícios 5 a 15
 
+> Vídeo de referência: [Curso Python #07 - Operadores Aritméticos](https://youtu.be/Vw6gLypRKmY)
+
 ### Introdução aos Operadores Aritméticos
 
 Nesta aula, damos um passo importante: aprender a trabalhar com cálculos em Python. Diferente da matemática tradicional que usa símbolos como `÷` e `×`, a programação utiliza caracteres específicos do teclado para representar operações. Esses operadores são a base para qualquer tipo de processamento numérico e serão fundamentais para construir programas mais complexos.
@@ -279,6 +281,8 @@ Os exercícios propostos nessa parte do curso ajudam a consolidar os conceitos a
 
 ## Aula 8 - Utilizando Módulos + Exercícios 16 a 20 + Desafios
 
+> Vídeo de referência: [Curso Python #08 - Utilizando Módulos](https://youtu.be/oOUyhGNib2Q)
+
 ### Introdução ao Uso de Módulos
 
 Até este ponto, já vimos como escrever programas básicos com entradas, operações e saídas. Porém, em programação, é muito comum precisar de recursos que já foram implementados por outras pessoas, para não precisar reescrever tudo do zero. É exatamente nesse ponto que os módulos entram em cena. Um módulo é, em termos simples, um conjunto de funções, constantes e recursos prontos que podem ser reutilizados em nossos programas. Pense nele como uma biblioteca de ferramentas: em vez de construir cada instrumento do início, você pega aquilo que já está pronto e usa de forma prática.
@@ -495,6 +499,8 @@ Para aprofundamento prático consulte:
 Esses exercícios são uma excelente oportunidade para colocar em prática tudo o que foi aprendido nesta aula, principalmente o uso de funções matemáticas, o cálculo de medidas como hipotenusa e razões trigonométricas, a aplicação de números aleatórios em situações simples e a utilização de recursos extras para melhorar a apresentação dos programas.
 
 ## Aula 9 - Manipulando Texto + Exercícios 21 a 26
+
+> Vídeo de referência: [Curso Python #09 - Manipulando Texto](https://youtu.be/a7DH88vk2Sk)
 
 ### O Conceito de *String* e o Gerenciamento na Memória
 

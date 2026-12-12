@@ -17,6 +17,8 @@
 ---
 ## Aula 4 – Primeiros Comandos em Python3 + Exercício 0 + Desafios
 
+> Vídeo de referência: [Curso Python #04 - Primeiros comandos em Python3](https://youtu.be/31llNGKWDdo)
+
 Esta aula abordará os conceitos e comandos bases de:
 
 - Interação com usuário e exibição de mensagens
@@ -178,6 +180,8 @@ Esses exercícios ajudam a consolidar o uso inicial de variáveis, entrada de da
 
 ## Aula 5 - Instalando o *PyCharm* e o *QPython3* + Exercícios 1 e 2
 
+> Vídeo de referência: [Curso Python #05 - Instalando o PyCharm e o QPython3](https://youtu.be/ElRd0cbXIv4)
+
 Para facilitar o aprendizado em Python, a instalação de uma *IDE* (*Integrated Development Environment*) otimizada para o desenvolvimento na linguagem Python, é de grande ajuda!
 
 Verifique a documentação no [site da JetBrains para instalar o PyCharm](https://www.jetbrains.com/pycharm/).
@@ -193,6 +197,8 @@ Para aprofundamento prático, consulte:
 Esses exercícios complementam a prática inicial com o Python, reforçando a ideia de como escrever pequenos programas, testar comandos e observar o comportamento das instruções em tempo de execução. Eles ajudam a fortalecer a confiança do estudante ao começar a construir soluções simples e direto no terminal.
 
 ## Aula 6 - Tipos Primitivos e Saída de Dados + Exercícios 3 e 4 + Desafios
+
+> Vídeo de referência: [Curso Python #06 - Tipos Primitivos e Saída de Dados](https://youtu.be/hdDHg1p3YVc)
 
 Como visto na aula 4, variáveis recebem valores, valores esses que são definidos por tipos.
 
