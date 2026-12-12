@@ -123,16 +123,16 @@ print(f'Tenha um bom dia, {nome}!')
 
 Para aprofundamento prático, consulte:
 
-- <a href="exe036.py">Exercício 36</a>
-- <a href="exe037.py">Exercício 37</a>
-- <a href="exe038.py">Exercício 38</a>
-- <a href="exe039.py">Exercício 39</a>
-- <a href="exe040.py">Exercício 40</a>
-- <a href="exe041.py">Exercício 41</a>
-- <a href="exe042.py">Exercício 42</a>
-- <a href="exe043.py">Exercício 43</a>
-- <a href="exe044.py">Exercício 44</a>
-- <a href="exe045.py">Exercício 45</a>
+- <a href="./exe036.py">Exercício 36</a>
+- <a href="./exe037.py">Exercício 37</a>
+- <a href="./exe038.py">Exercício 38</a>
+- <a href="./exe039.py">Exercício 39</a>
+- <a href="./exe040.py">Exercício 40</a>
+- <a href="./exe041.py">Exercício 41</a>
+- <a href="./exe042.py">Exercício 42</a>
+- <a href="./exe043.py">Exercício 43</a>
+- <a href="./exe044.py">Exercício 44</a>
+- <a href="./exe045.py">Exercício 45</a>
 
 Os exercícios acima mostram na prática como criar estruturas condicionais em casos específicos e até mesmo exemplos reais, onde são realizadas lógicas de comparação de quantidades e valores para determinar novas ações.
 
@@ -213,17 +213,17 @@ print("O somatório de todos os valores fornecidos é igual a {}".format(soma))
 
 Para aprofundamento prático, consulte:
 
-- <a href="exe046.py">Exercício 46</a>
-- <a href="exe047.py">Exercício 47</a>
-- <a href="exe048.py">Exercício 48</a>
-- <a href="exe049.py">Exercício 49</a>
-- <a href="exe050.py">Exercício 50</a>
-- <a href="exe051.py">Exercício 51</a>
-- <a href="exe052.py">Exercício 52</a>
-- <a href="exe053.py">Exercício 53</a>
-- <a href="exe054.py">Exercício 54</a>
-- <a href="exe055.py">Exercício 55</a>
-- <a href="exe056.py">Exercício 56</a>
+- <a href="./exe046.py">Exercício 46</a>
+- <a href="./exe047.py">Exercício 47</a>
+- <a href="./exe048.py">Exercício 48</a>
+- <a href="./exe049.py">Exercício 49</a>
+- <a href="./exe050.py">Exercício 50</a>
+- <a href="./exe051.py">Exercício 51</a>
+- <a href="./exe052.py">Exercício 52</a>
+- <a href="./exe053.py">Exercício 53</a>
+- <a href="./exe054.py">Exercício 54</a>
+- <a href="./exe055.py">Exercício 55</a>
+- <a href="./exe056.py">Exercício 56</a>
 
 Os exercícios desta aula mostram a importância dessa estrutura, pois ela integra as ferramentas mais relevantes para a fluidez e otimização do seu código.
 
@@ -234,4 +234,4 @@ E atenção aos sinais vitais do Python: Esquecer os dois pontos (:) no final do
 ---
 ---
 
-**Navegação:** <a href="aula10a11_mundo1.md">← Aula anterior - Mundo 1 - Aula 10 a 11</a> | <a href="aula14a15_mundo2.md">Próxima aula - Mundo 2 - Aula 14 a 15 →</a>
+**Navegação:** <a href="../aula-10-a-11-mundo1/aula10a11_mundo1.md">← Aula anterior - Mundo 1 - Aula 10 a 11</a> | <a href="../aula-14-a-15-mundo2/aula14a15_mundo2.md">Próxima aula - Mundo 2 - Aula 14 a 15 →</a>

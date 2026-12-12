@@ -279,12 +279,12 @@ Use uma **tupla** quando os dados não precisarão mudar depois da criação. Us
 
 Os exercícios desta aula desenvolvem o uso de tuplas em situações práticas:
 
-- <a href="exe072.py">Exercício 72</a>
-- <a href="exe073.py">Exercício 73</a>
-- <a href="exe074.py">Exercício 74</a>
-- <a href="exe075.py">Exercício 75</a>
-- <a href="exe076.py">Exercício 76</a>
-- <a href="exe077.py">Exercício 77</a>
+- <a href="./exe072.py">Exercício 72</a>
+- <a href="./exe073.py">Exercício 73</a>
+- <a href="./exe074.py">Exercício 74</a>
+- <a href="./exe075.py">Exercício 75</a>
+- <a href="./exe076.py">Exercício 76</a>
+- <a href="./exe077.py">Exercício 77</a>
 
 Ao resolver os exercícios, pratique:
 
@@ -297,4 +297,4 @@ Ao resolver os exercícios, pratique:
 
 ---
 
-**Navegação:** <a href="aula14a15_mundo2.md">← Aula anterior - Mundo 2 - Aula 14 a 15</a> | <a href="aula18a19_mundo3.md">Próxima aula - Mundo 3 - Aula 18 a 19 →</a>
+**Navegação:** <a href="../aula-14-a-15-mundo2/aula14a15_mundo2.md">← Aula anterior - Mundo 2 - Aula 14 a 15</a> | Próxima aula - Mundo 3 - Aula 18 a 19 →

@@ -127,14 +127,14 @@ print('PARABÉNS!' if média >= 6.0 else 'ESTUDE MAIS!')
 
 Para aprofundamento prático, consulte:
 
-- <a href="exe027.py">Exercício 27</a>
-- <a href="exe028.py">Exercício 28</a>
-- <a href="exe029.py">Exercício 29</a>
-- <a href="exe030.py">Exercício 30</a>
-- <a href="exe031.py">Exercício 31</a>
-- <a href="exe032.py">Exercício 32</a>
-- <a href="exe033.py">Exercício 33</a>
-- <a href="exe034.py">Exercício 34</a>
+- <a href="./exe027.py">Exercício 27</a>
+- <a href="./exe028.py">Exercício 28</a>
+- <a href="./exe029.py">Exercício 29</a>
+- <a href="./exe030.py">Exercício 30</a>
+- <a href="./exe031.py">Exercício 31</a>
+- <a href="./exe032.py">Exercício 32</a>
+- <a href="./exe033.py">Exercício 33</a>
+- <a href="./exe034.py">Exercício 34</a>
 
 Os exercícios desta aula, englobam o conceito de estruturas condicionais, mesclando com técnicas aprendidas durante outras aulas, como métodos de limpeza, transformação e operadores. 
 
@@ -265,9 +265,9 @@ print("Esse texto terá o padrão {}{}{}!".format(cores['preto_e_branco'], nome,
 
 O exercício final do mundo 1 do curso de Python é uma revisão completa de todos os outros exercícios, pois o intuito do mesmo, é de estilizar as saídas de todos os exercícios ocorridos até o momento.
 
-- <a href="exe035.py">Exercício 35</a>
+- <a href="./exe035.py">Exercício 35</a>
 
 ---
 ---
 
-**Navegação:** <a href="aula07a09_mundo1.md">← Aula anterior - Mundo 1 - Aula 7 a 9</a> | <a href="aula12a13_mundo2.md">Próxima aula - Mundo 2 - Aula 12 a 13 →</a>
+**Navegação:** <a href="../aula-07-a-09-mundo1/aula07a09_mundo1.md">← Aula anterior - Mundo 1 - Aula 7 a 9</a> | <a href="../aula-12-a-13-mundo2/aula12a13_mundo2.md">Próxima aula - Mundo 2 - Aula 12 a 13 →</a>

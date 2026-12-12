@@ -110,7 +110,7 @@ E para obter os requisitos acima, basta seguir o passo-a-passo de instalação c
 
 ---
 
-**Navegação:** <a href="aula04a06_mundo1.md">Próxima aula - Mundo 1 - Aula 4 a 6 →</a>
+**Navegação:** <a href="../aula-04-a-06-mundo1/aula04a06_mundo1.md">Próxima aula - Mundo 1 - Aula 4 a 6 →</a>
 
 
 

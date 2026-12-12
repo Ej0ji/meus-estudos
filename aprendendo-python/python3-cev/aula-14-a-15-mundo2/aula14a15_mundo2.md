@@ -143,15 +143,15 @@ As duas estruturas podem resolver alguns dos mesmos problemas. A escolha depende
 
 Os exercícios a seguir colocam em prática o uso do `while` em situações variadas, como validação de dados, repetição controlada pelo usuário, contadores, acumuladores e condições de parada. Ao resolvê-los, observe como a condição do laço determina quando cada programa deve continuar ou encerrar.
 
-- <a href="exe057.py">Exercício 57 - Validação de Dados</a>
-- <a href="exe058.py">Exercício 58 - Jogo da Adivinhação v2.0</a>
-- <a href="exe059.py">Exercício 59 - Menu de Opções</a>
-- <a href="exe060.py">Exercício 60 - Cálculo do Fatorial</a>
-- <a href="exe061.py">Exercício 61 - Progressão Aritmética v2.0</a>
-- <a href="exe062.py">Exercício 62 - Super Progressão Aritmética v3.0</a>
-- <a href="exe063.py">Exercício 63 - Sequência de Fibonacci v1.0</a>
-- <a href="exe064.py">Exercício 64 - Tratando Vários Valores v1.0</a>
-- <a href="exe065.py">Exercício 65 - Maior e Menor Valores</a>
+- <a href="./exe057.py">Exercício 57 - Validação de Dados</a>
+- <a href="./exe058.py">Exercício 58 - Jogo da Adivinhação v2.0</a>
+- <a href="./exe059.py">Exercício 59 - Menu de Opções</a>
+- <a href="./exe060.py">Exercício 60 - Cálculo do Fatorial</a>
+- <a href="./exe061.py">Exercício 61 - Progressão Aritmética v2.0</a>
+- <a href="./exe062.py">Exercício 62 - Super Progressão Aritmética v3.0</a>
+- <a href="./exe063.py">Exercício 63 - Sequência de Fibonacci v1.0</a>
+- <a href="./exe064.py">Exercício 64 - Tratando Vários Valores v1.0</a>
+- <a href="./exe065.py">Exercício 65 - Maior e Menor Valores</a>
 
 ---
 ## Aula 15 - Interrompendo Repetições `while` + Exercícios 66 a 71
@@ -231,14 +231,14 @@ F-strings são uma alternativa concisa ao método `.format()` e facilitam a leit
 
 Os exercícios desta aula permitem praticar repetições cujo encerramento depende dos dados ou de uma condição encontrada durante a execução. Use `break` com atenção para encerrar o laço no momento correto e evite processar o valor que serve apenas como condição de parada. As f-strings também podem ser usadas para apresentar resultados de forma clara.
 
-- <a href="exe066.py">Exercício 66</a>
-- <a href="exe067.py">Exercício 67</a>
-- <a href="exe068.py">Exercício 68</a>
-- <a href="exe069.py">Exercício 69</a>
-- <a href="exe070.py">Exercício 70</a>
-- <a href="exe071.py">Exercício 71</a>
+- <a href="./exe066.py">Exercício 66</a>
+- <a href="./exe067.py">Exercício 67</a>
+- <a href="./exe068.py">Exercício 68</a>
+- <a href="./exe069.py">Exercício 69</a>
+- <a href="./exe070.py">Exercício 70</a>
+- <a href="./exe071.py">Exercício 71</a>
 
 ---
 ---
 
-**Navegação:** <a href="aula12a13_mundo2.md">← Aula anterior - Mundo 2 - Aula 12 a 13</a> | <a href="aula16a17_mundo3.md">Próxima aula - Mundo 3 - Aula 16 a 17 →</a>
+**Navegação:** <a href="../aula-12-a-13-mundo2/aula12a13_mundo2.md">← Aula anterior - Mundo 2 - Aula 12 a 13</a> | <a href="../aula-16-a-17-mundo3/aula16a17_mundo3.md">Próxima aula - Mundo 3 - Aula 16 a 17 →</a>

@@ -171,8 +171,8 @@ Resultado: Escreva seu nome: ____
 
 Para aprofundamento prático, consulte:
 
-- <a href="exe000.py">Exercício 0</a>
-- <a href="dsfs_aula4.py">Desafios</a>
+- <a href="./exe000.py">Exercício 0</a>
+- <a href="./dsfs_aula4.py">Desafios</a>
 
 Esses exercícios ajudam a consolidar o uso inicial de variáveis, entrada de dados e a lógica básica de interação com o usuário. Eles são uma boa forma de colocar em prática os primeiros conceitos vistos na aula, especialmente o uso da função `input()` e o entendimento de como um programa pode receber e processar informações.
 
@@ -187,8 +187,8 @@ Verifique a documentação no [site da JetBrains para instalar o PyCharm](https:
 
 Para aprofundamento prático, consulte:
 
-- <a href="exe001.py">Exercício 1</a>
-- <a href="exe002.py">Exercício 2</a>
+- <a href="./exe001.py">Exercício 1</a>
+- <a href="./exe002.py">Exercício 2</a>
 
 Esses exercícios complementam a prática inicial com o Python, reforçando a ideia de como escrever pequenos programas, testar comandos e observar o comportamento das instruções em tempo de execução. Eles ajudam a fortalecer a confiança do estudante ao começar a construir soluções simples e direto no terminal.
 
@@ -262,13 +262,13 @@ Os métodos de verificação de tipos (is...) são testes lógicos nativos do Py
 
 Para aprofundamento prático, consulte:
 
-- <a href="exe003.py">Exercício 3</a>
-- <a href="exe004.py">Exercício 4</a>
-- <a href="dsfs_aula6.py">Desafios</a>
+- <a href="./exe003.py">Exercício 3</a>
+- <a href="./exe004.py">Exercício 4</a>
+- <a href="./dsfs_aula6.py">Desafios</a>
 
 Esses exercícios ajudam a consolidar o uso de entrada e saída de dados, além de introduzir noções básicas de manipulação de tipos e transformação de valores. Eles são importantes porque mostram como o Python pode receber informações do usuário e tratá-las de formas diferentes, dependendo do contexto do problema.
 
 ---
 ---
 
-**Navegação:** <a href="aula01a03_mundo1.md">← Aula anterior - Mundo 1 - Aula 1 a 3</a> | <a href="aula07a09_mundo1.md">Próxima aula - Mundo 1 - Aula 7 a 9 →</a>
+**Navegação:** <a href="../aula-01-a-03-mundo1/aula01a03_mundo1.md">← Aula anterior - Mundo 1 - Aula 1 a 3</a> | <a href="../aula-07-a-09-mundo1/aula07a09_mundo1.md">Próxima aula - Mundo 1 - Aula 7 a 9 →</a>
