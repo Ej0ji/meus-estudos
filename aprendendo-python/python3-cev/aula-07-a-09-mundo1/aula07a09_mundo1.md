@@ -186,6 +186,8 @@ Tendo domínio nas diversas formas de calcular diferentes valores em Python, é 
 
 O método `.format()` é uma ferramenta poderosa para isso. Ele permite inserir valores dentro de uma *string* e formatar como desejamos:
 
+Observe a chamada `texto.format(...)`: `.format()` é um **método** da string, por isso aparece depois do ponto e é chamado a partir do texto que contém os marcadores `{}`. Isso é diferente de uma função como `len(texto)`, chamada pelo nome e recebendo o texto como argumento.
+
 #### Espaçamento e Alinhamento
 
 **`{:20}` — Espaço fixo (padrão à esquerda):**
@@ -317,7 +319,7 @@ import math
 print(math.sqrt(16))
 ```
 
-Nesse exemplo, `sqrt()` pertence ao módulo `math`, por isso é preciso usar o prefixo `math.`.
+Nesse exemplo, `sqrt()` é uma **função** disponibilizada pelo módulo `math`, por isso é preciso usar o prefixo `math.`. O ponto aqui indica em qual módulo a função está; não transforma `sqrt()` em método de um número.
 
 #### Importação Específica: `from ... import ...`
 
@@ -574,6 +576,8 @@ Basicamente, fatiar uma *string* consiste em extrair pedaços específicos dela.
 ### Métodos de Análise de *Strings*
 
 Estas são funções e métodos que servem para investigar a estrutura do texto e extrair dados quantitativos ou lógicos:
+
+Repare na forma de chamada: `len(frase)` é uma função que recebe a string como argumento; `frase.count('o')` e `frase.find('deo')` são métodos chamados a partir da própria string. A função ou método pode retornar um resultado para ser usado ou exibido.
 
 - **`len(frase)`**: Função interna mede o comprimento do texto. Ela retorna um número inteiro correspondente ao total de caracteres e espaços que a *string* ocupa na memória.
 - **`frase.count('o')`**: Método que conta a quantidade exata de vezes que o caractere minúsculo `'o'` surge no texto.

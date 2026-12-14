@@ -209,6 +209,8 @@ for posicao, item in enumerate(lanche):
 
 ### Métodos e Operações Úteis
 
+> **Observação — funções e métodos:** Ambos são recursos prontos do Python e são chamados com parênteses, mas a forma de chamada é diferente. Uma **função** é chamada pelo próprio nome e recebe o dado como argumento, como em `len(lanche)` ou `sorted(numeros)`. Um **método** é associado a um tipo de dado e é chamado depois do valor, com um ponto, como em `lanche.count('suco')` ou `cores.index('azul')`. Em resumo: `funcao(dado)` versus `dado.metodo()`. A criação de funções próprias será estudada mais adiante.
+
 Tuplas podem ser somadas, gerando uma nova tupla formada pela união das duas:
 
 ```python

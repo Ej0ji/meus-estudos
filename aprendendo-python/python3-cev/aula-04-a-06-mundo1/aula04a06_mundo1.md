@@ -38,7 +38,7 @@ OBS: Durante os exercícios é interessante observar que, para determinados prob
 
 Para exibir mensagens, textos, resultados de cálculos e valores, pode-se utilizar a função `print()`
 
-    *OBS: O conceito de funções será visto mais a frente no curso*
+    *Observação: aqui já usamos funções prontas do Python, como `print()` e `input()`. Mais adiante, o curso explicará como criar nossas próprias funções.*
 
 #### Exibição de Textos:
 
@@ -256,6 +256,8 @@ Resultado: Insira um número: 3 -> (True) (tipo str para bool)
 ### Métodos de Verificação de Tipos (is...)
 
 Em casos, onde o objetivo é identificar de forma condicional (condicionais serão vistos mais a frente no curso) as saídas e tipos de variáveis, existem diversos métodos de verificação.
+
+Aqui aparece a diferença entre uma **função** e um **método**. A função é chamada pelo nome e recebe o dado entre parênteses, como `type(valor)`. O método é chamado a partir de um valor ou objeto, usando um ponto, como `texto.isnumeric()`. Ambos podem receber argumentos e produzir um resultado; o formato da chamada ajuda a reconhecer a diferença.
 
 Os métodos de verificação de tipos (is...) são testes lógicos nativos do Python para descobrir as propriedades do valor digitado, usando objetos de *string*:
 
