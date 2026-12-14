@@ -54,6 +54,8 @@ Os principais tipos de variáveis compostas estudados no curso são tuplas, list
 - a tupla é **imutável**, ou seja, não pode ser alterada depois de criada;
 - podem armazenar elementos de tipos diferentes.
 
+“Ordenada” significa que os elementos mantêm uma sequência e posições definidas; não significa que estejam classificados por valor. Por exemplo, em `(8, 2, 5)`, o `8` continua na posição `0`, mesmo que não seja o menor número.
+
 ---
 
 ### Tuplas em Python
@@ -80,6 +82,8 @@ pessoa = ('Gustavo', 39, 1.75, 'M')
 ```
 
 Nesta tupla, existem uma string, um inteiro, um número real e outra string.
+
+Os elementos podem ser acessados pela posição, mas a ordem é importante: cada índice identifica um elemento específico. Um índice que não existe (por exemplo, `pessoa[4]`) causa `IndexError`.
 
 Para criar uma tupla com apenas um elemento, a vírgula final é obrigatória:
 
@@ -121,6 +125,16 @@ lanche = ('hambúrguer', 'suco', 'pizza', 'pudim')
 print(len(lanche))  # 4
 ```
 
+Também é possível atribuir os elementos de uma tupla a variáveis em uma única operação, na mesma ordem:
+
+```python
+nome, idade = ('Ana', 20)
+print(nome)   # Ana
+print(idade)  # 20
+```
+
+O número de variáveis precisa corresponder ao número de elementos da tupla.
+
 ---
 
 ### Indexação e Fatiamento
@@ -150,7 +164,7 @@ print(lanche[::2])   # ('hambúrguer', 'pizza')
 print(lanche[::-1])  # ('pudim', 'pizza', 'suco', 'hambúrguer')
 ```
 
-No fatiamento, o índice inicial é incluído e o índice final é excluído:
+O formato geral é `tupla[inicio:fim:passo]`. No fatiamento, o índice inicial é incluído e o índice final é excluído; o passo define de quantas posições avançar. Se algum desses valores for omitido, o Python usa o início, o fim ou o passo padrão. O resultado do fatiamento continua sendo uma tupla:
 
 ```python
 lanche[1:3]
@@ -219,12 +233,16 @@ numeros = (1, 2, 2, 3, 2)
 print(numeros.count(2))  # 3
 ```
 
+Se o elemento não aparecer, `count()` retorna `0`.
+
 O método `index()` informa a posição da primeira ocorrência de um elemento:
 
 ```python
 cores = ('verde', 'azul', 'amarelo', 'azul')
 print(cores.index('azul'))  # 1
 ```
+
+O índice retornado começa em `0`. Se o valor não estiver presente (ou não aparecer na faixa pesquisada), `index()` causa `ValueError`.
 
 Para localizar uma ocorrência dentro de uma faixa, podemos usar o índice inicial:
 
@@ -264,6 +282,21 @@ lanche = ('hambúrguer', 'suco', 'pizza', 'pudim')
 ```
 
 A execução acima causa `TypeError`, pois tuplas não são mutáveis.
+
+Essa imutabilidade impede substituir, acrescentar ou remover elementos da tupla. Ela não impede que uma variável receba outra tupla:
+
+```python
+cores = ('azul', 'verde')
+cores = ('vermelho', 'amarelo')  # a variável agora referencia outra tupla
+```
+
+Se um elemento da tupla for, por si só, um objeto mutável (como uma lista), esse objeto ainda pode ser modificado; o que não pode mudar é a composição da tupla:
+
+```python
+dados = ([1, 2], 'A')
+dados[0].append(3)  # permitido: modifica a lista dentro da tupla
+# dados[0] = [4, 5]  # TypeError: tentaria substituir um elemento da tupla
+```
 
 É possível apagar uma tupla inteira da memória com `del`:
 
@@ -316,10 +349,15 @@ Nesta aula, estudamos as **listas**, outra variável composta do Python. Diferen
 
 ### O Conceito de Lista
 
-Uma lista representa uma sequência ordenada de valores. Ela pode conter números, textos, valores lógicos ou dados misturados:
+Uma lista representa uma sequência de valores ordenados em que cada elemento ocupa uma posição definida. Nesse contexto, **ordenada não quer dizer que os valores estejam classificados do menor para o maior**: quer dizer que a lista mantém uma ordem de elementos, e cada um pode ser localizado pelo seu índice. Por exemplo, em `[2, 5, 9, 1]`, o `2` está na posição `0`, o `5` na posição `1` e assim por diante. A lista continua nessa ordem mesmo que os números não estejam em ordem crescente.
+
+Essa sequência pode ser alterada — por exemplo, ao inserir um elemento em uma posição específica ou ao usar `sort()` para classificar os valores. A lista também pode conter números, textos, valores lógicos ou dados misturados:
 
 ```python
 lista = [2, 5, 9, 1]
+
+print(lista[0])  # 2: o elemento que está na primeira posição
+print(lista[3])  # 1: o elemento que está na quarta posição
 ```
 
 Assim como nas tuplas, o primeiro elemento está na posição `0`. As listas são escritas com **colchetes** (`[]`) e os elementos são separados por vírgulas.
@@ -383,8 +421,8 @@ Também podemos obter partes da lista por fatiamento:
 print(valores[1:3])   # [2, 5]
 print(valores[:3])    # [8, 2, 5]
 print(valores[2:])    # [5, 4, 9]
-print(valores[::2])   # [8, 5, 9]
-print(valores[::-1])  # [9, 4, 5, 2, 8]
+print(valores[::2])   # [8, 5, 9] - percorre a lista do início ao fim, avançando de 2 em 2 posições
+print(valores[::-1])  # [9, 4, 5, 2, 8] - percorre a lista de trás para frente, usando passo -1
 ```
 
 As posições podem ser alteradas diretamente:
@@ -425,58 +463,66 @@ print(len(valores))  # 5
 
 ### Adicionando Elementos
 
-O método `append()` adiciona um elemento ao final da lista:
+`append()` é um método de lista que acrescenta **um elemento no final**. Ele altera a própria lista e não cria outra. O valor passado é tratado como um único elemento; por exemplo, passar outra lista para `append()` adiciona essa lista inteira como um item:
 
 ```python
 valores = [8, 2, 5]
 valores.append(7)
 print(valores)  # [8, 2, 5, 7]
+
+valores.append([10, 11])
+print(valores)  # [8, 2, 5, 7, [10, 11]]
 ```
 
-O método `insert()` recebe a posição e o valor que serão inseridos:
+`insert(posicao, valor)` também acrescenta um elemento, mas na posição indicada. O primeiro argumento é o índice onde o novo item deve entrar; o segundo é o próprio item. Os elementos que já ocupavam essa posição e as seguintes são deslocados para a direita:
 
 ```python
+valores = [8, 2, 5, 7]
 valores.insert(1, 10)
 print(valores)  # [8, 10, 2, 5, 7]
 ```
 
-Ao inserir em uma posição já ocupada, o elemento anterior e os seguintes são deslocados para a direita. O `append()` sempre adiciona no final.
+Use `append()` quando quiser incluir no final e `insert()` quando precisar escolher a posição.
 
 ---
 
 ### Removendo Elementos
 
-O comando `del` remove um elemento pela posição:
+`del` é um comando da linguagem, não um método da lista. Ele apaga o elemento indicado pelo índice e altera a lista original; não devolve o elemento removido. Também pode apagar uma faixa de posições usando um fatiamento:
 
 ```python
+# Os valores serão deletados em sequência
 valores = [8, 2, 5, 7]
 del valores[2]
 print(valores)  # [8, 2, 7]
-```
 
-Também é possível remover a última posição do `del`:
-
-```python
 del valores[-1]
-print(valores)
+print(valores)  # [8, 2]
+
+del valores[0:1]
+print(valores)  # [2]
 ```
 
-O método `pop()` remove e retorna o elemento indicado:
+`pop()` remove um elemento da lista **e retorna o valor removido**. Sem argumento, remove o último; com um índice, remove a posição indicada. Isso permite guardar ou usar o item depois de removê-lo:
 
 ```python
+# Os valores serão popados em sequência
 valores = [8, 2, 5, 7]
-print(valores.pop())   # 7
-print(valores)         # [8, 2, 5]
+ultimo = valores.pop()
+print(ultimo)   # 7
+print(valores)  # [8, 2, 5]
 ```
 
-Sem índice, `pop()` remove o último elemento. Informando uma posição, é possível remover outro elemento:
+Por exemplo, `pop(1)` remove e retorna o elemento do índice `1`. A lista precisa conter a posição informada; caso contrário, Python gera um erro (`IndexError`).
 
 ```python
-valores.pop(1)
-print(valores)  # [8, 5]
+# lista 'valores' aqui é continuação da lista acima
+removido = valores.pop(1)
+print(removido)  # 2
+print(valores)   # [8, 5]
 ```
 
-Já o método `remove()` recebe o **valor** e remove a primeira ocorrência encontrada:
+`remove(valor)` procura pelo **valor** informado e apaga sua primeira ocorrência. Diferentemente de `pop()`, recebe um valor, não um índice, e não retorna o item removido:
 
 ```python
 valores = [8, 2, 5, 2]
@@ -484,7 +530,7 @@ valores.remove(2)
 print(valores)  # [8, 5, 2]
 ```
 
-Para evitar um erro ao remover um valor que pode não existir, é possível verificar antes com `in`:
+Se o valor não estiver na lista, `remove()` gera um erro (`ValueError`). Quando a presença do item não é garantida, verifique antes com `in`:
 
 ```python
 if 2 in valores:
@@ -495,7 +541,7 @@ if 2 in valores:
 
 ### Ordenando e Analisando Listas
 
-O método `sort()` organiza os elementos dentro da própria lista:
+`sort()` organiza os elementos **na própria lista** (ordem crescente por padrão) e, portanto, modifica a sequência original. Com `reverse=True`, coloca os itens em ordem decrescente. O método altera a lista e retorna `None`; não use seu retorno como se fosse uma nova lista:
 
 ```python
 valores = [8, 2, 5, 4, 9]
@@ -507,7 +553,7 @@ valores.sort(reverse=True)
 print(valores)  # [9, 8, 5, 4, 2]
 ```
 
-Ao contrário de `sort()`, a função `sorted()` retorna uma nova lista ordenada sem alterar diretamente a original:
+`sorted()` é uma função, não um método da lista. Ela recebe uma sequência e devolve **uma nova lista ordenada**, preservando a sequência original. Também aceita `reverse=True` para produzir a ordem decrescente:
 
 ```python
 valores = [8, 2, 5]
@@ -515,7 +561,10 @@ nova_lista = sorted(valores)
 
 print(valores)      # [8, 2, 5]
 print(nova_lista)   # [2, 5, 8]
+print(sorted(valores, reverse=True))  # [8, 5, 2]
 ```
+
+Em resumo: use `sort()` para reorganizar a lista existente; use `sorted()` quando quiser obter uma versão ordenada sem modificar a original.
 
 Os métodos e funções úteis nesta parte da aula incluem:
 
@@ -559,11 +608,23 @@ print(lista_a)  # [2, 3, 4]
 print(lista_b)  # [99, 3, 4]
 ```
 
-Outro recurso de cópia é o método `copy()`:
+O método `copy()` cria e retorna uma nova lista externa. A cópia é **superficial** porque os elementos que já são objetos mutáveis, como listas internas, não são copiados: a original e a cópia continuam apontando para esses mesmos objetos internos.
 
 ```python
-lista_b = lista_a.copy()
+original = [['Ana', 20], ['Bia', 25]]
+copia = original.copy()
+
+# Troca um elemento da lista externa: só a cópia é alterada
+copia[0] = ['Caio', 18]
+
+# Altera uma lista interna compartilhada: a mudança aparece nas duas
+copia[1][1] = 26
+
+print(original)  # [['Ana', 20], ['Bia', 26]]
+print(copia)     # [['Caio', 18], ['Bia', 26]]
 ```
+
+Assim, a lista externa `copia` é independente — por isso substituir `copia[0]` não altera `original[0]`. Porém, `original[1]` e `copia[1]` são a mesma lista interna; ao mudar a idade de Bia por uma delas, a alteração aparece nas duas. Para listas de valores imutáveis, como números ou textos, essa diferença normalmente não é perceptível.
 
 ---
 
