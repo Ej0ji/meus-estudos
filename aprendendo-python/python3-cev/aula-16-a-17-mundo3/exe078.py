@@ -3,6 +3,10 @@
 
 # Criar um programa que leia 5 valores numéricos inteiros e os guarde em uma lista. No final, mostre o maior e o menor valor digitado e suas posições na lista.
 
+# ----------------------------------------------------------------------------
+
+# LÓGICA
+
 # --- Inicialização e Input de Dados -----------------------------------------
 
 print(f'{'Lista de Números Inteiros':=^40}\n')
@@ -12,6 +16,7 @@ for i in range(5):
     lista_numeros.append(int(input(f'{f'Digite o {i + 1} número: ':+>20}')))
 
 print(f'\n{'=' * 40}\n')
+
 # ----------------------------------------------------------------------------
 
 # --- Lógica de Procura dos Maiores e Menores Números da Lista ---------------
