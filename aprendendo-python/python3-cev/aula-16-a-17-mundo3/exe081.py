@@ -16,6 +16,7 @@
 lista_numeros = list()
 numero = ''
 indice_numero = 0
+numero_5_existe = False
 
 # -------------------------------------------------------------------------------------------------------
 
@@ -41,6 +42,9 @@ while True:
 
 lista_numeros.sort(reverse=True)
 
+if 5 in lista_numeros:
+    numero_5_existe = True
+
 print(f'\n{'=' * 60}\n')
 
 # -------------------------------------------------------------------------------------------------------
@@ -50,6 +54,11 @@ print(f'\n{'=' * 60}\n')
 
 print(f'Lista Ordenada de Forma Decrescente: {lista_numeros}')
 print(f'Quantidade de Números da Lista: {len(lista_numeros)}')
+
+if numero_5_existe == True:
+    print(f'Por fim, o número 5 foi encontrado dentro da lista!')
+else:
+    print(f'Por fim, o número 5 não foi encontrado dentro da lista!')
 
 print(f'\n{'=' * 60}\n')
 
