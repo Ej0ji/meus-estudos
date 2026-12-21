@@ -1,7 +1,7 @@
 # Exercício 81 - Aula 17
 # Utilize as aspas triplas (''' ''') ou hashtag (#) para comentar e testar cada comando linha a linha.
 
-# Crie um programa que leia vários números e os coloque em uma lista.
+# Criar um programa que leia vários números e os coloque em uma lista.
 # Ao final, mostre a quantidade de números digitados, a lista em ordem decrescente
 # e indique se o valor 5 foi digitado.
 
@@ -14,7 +14,7 @@
 # --- Inicialização de Variáveis ------------------------------------------------------------------------
 
 lista_numeros = list()
-numero = ''
+input_valor = ''
 indice_numero = 0
 numero_5_existe = False
 
@@ -29,15 +29,15 @@ while True:
 
     indice_numero += 1
 
-    numero = input(f'Digite o {indice_numero} número: ').strip().upper()
-    if numero.isnumeric() == True:
-        lista_numeros.append(float(numero))
-    elif numero == 'PARAR':
+    input_valor = input(f'Digite o {indice_numero} número: ').strip().upper()
+    if input_valor.isnumeric() == True:
+        lista_numeros.append(float(input_valor))
+    elif input_valor == 'PARAR':
         break
     else:
-        while numero.isnumeric() == False and numero != 'PARAR':
-            numero = input(f'Valor inválido. Digite o {indice_numero} número novamente: ').strip().upper()
-        lista_numeros.append(float(numero))
+        while input_valor.isnumeric() == False and input_valor != 'PARAR':
+            input_valor = input(f'Valor inválido. Digite o {indice_numero} número novamente: ').strip().upper()
+        lista_numeros.append(float(input_valor))
 
 
 lista_numeros.sort(reverse=True)
