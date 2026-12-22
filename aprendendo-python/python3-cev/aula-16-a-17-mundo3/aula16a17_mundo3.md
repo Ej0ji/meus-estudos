@@ -22,6 +22,14 @@
   - [Copiando Listas](#copiando-listas)
   - [Listas ou Tuplas](#listas-ou-tuplas)
   - [Relação com os Exercícios 78 a 83](#relação-com-os-exercícios-78-a-83)
+- [Aula 17 - Listas (Parte 2)](#aula-17---listas-parte-2)
+  - [Listas Compostas](#listas-compostas)
+  - [Estrutura de uma Lista Composta](#estrutura-de-uma-lista-composta)
+  - [Percorrendo Listas Compostas](#percorrendo-listas-compostas)
+  - [Preenchendo uma Lista Composta](#preenchendo-uma-lista-composta)
+  - [Cópia de Dados com Fatiamento](#cópia-de-dados-com-fatiamento)
+  - [Analisando Dados](#analisando-dados)
+  - [Relação com os Exercícios 84 a 89](#relação-com-os-exercícios-84-a-89)
 
 ---
 
@@ -664,6 +672,153 @@ Para aprofundamento prático, consulte:
 - <a href="./exe081.py">Exercício 81</a>
 - <a href="./exe082.py">Exercício 82</a>
 - <a href="./exe083.py">Exercício 83</a>
+
+---
+
+## Aula 17 - Listas (Parte 2)
+
+Nesta segunda parte da aula, usamos listas compostas para organizar dados relacionados dentro de uma estrutura principal. Esse recurso é útil quando precisamos representar registros, como nome e idade, ou construir matrizes e boletins.
+
+> Vídeo de referência: [Curso Python #17 - Listas (Parte 2)](https://youtu.be/YV_JQmZNFsk?si=_ji-feeb_sfEbbE)
+
+### Listas Compostas
+
+Uma lista composta é uma lista que possui outras listas como elementos:
+
+```python
+pessoas = [
+    ['Pedro', 25],
+    ['Maria', 19],
+    ['João', 32]
+]
+```
+
+No exemplo acima, cada item de `pessoas` representa um registro com dados relacionados. A lista externa controla os registros e as listas internas guardam os dados de cada registro.
+
+### Estrutura de uma Lista Composta
+
+Usamos dois índices para acessar os dados:
+
+```python
+print(pessoas[0])     # ['Pedro', 25]
+print(pessoas[0][0])  # Pedro
+print(pessoas[1][1])  # 19
+print(pessoas[2][0])  # João
+```
+
+O primeiro índice indica o registro dentro da lista principal. O segundo índice indica o dado dentro da lista interna.
+
+### Percorrendo Listas Compostas
+
+O `for` percorre os registros da lista externa:
+
+```python
+for pessoa in pessoas:
+    print(pessoa)
+```
+
+Também podemos acessar diretamente os dados de cada registro:
+
+```python
+for pessoa in pessoas:
+    print(f'Nome: {pessoa[0]}')
+    print(f'Idade: {pessoa[1]}')
+```
+
+Para percorrer todos os valores internos, podemos usar um laço dentro de outro:
+
+```python
+for pessoa in pessoas:
+    for dado in pessoa:
+        print(dado)
+```
+
+### Preenchendo uma Lista Composta
+
+Para cadastrar vários registros, usamos uma lista temporária e depois copiamos seu conteúdo para a lista principal:
+
+```python
+galera = []
+dado = []
+
+for contador in range(3):
+    dado.append(input('Nome: '))
+    dado.append(int(input('Idade: ')))
+    galera.append(dado[:])
+    dado.clear()
+
+print(galera)
+```
+
+A lista `dado` representa o registro temporário. O fatiamento `dado[:]` cria uma cópia antes de `dado.clear()` limpar o registro temporário.
+
+Sem essa cópia, `galera` poderia apontar para a mesma lista temporária em todas as posições.
+
+### Cópia de Dados com Fatiamento
+
+Ao usar `=`, duas variáveis compartilham a mesma lista:
+
+```python
+lista_a = [2, 3, 4]
+lista_b = lista_a
+
+lista_b[0] = 99
+
+print(lista_a)  # [99, 3, 4]
+print(lista_b)  # [99, 3, 4]
+```
+
+O fatiamento completo cria uma lista externa independente:
+
+```python
+lista_a = [2, 3, 4]
+lista_b = lista_a[:]
+
+lista_b[0] = 99
+
+print(lista_a)  # [2, 3, 4]
+print(lista_b)  # [99, 3, 4]
+```
+
+Essa cópia é superficial: ela cria uma nova lista externa, mas não cria cópias profundas de listas internas. Para os registros simples desta aula, o uso de `[:]` é adequado.
+
+### Analisando Dados
+
+Podemos percorrer uma lista composta para contar, separar ou localizar dados:
+
+```python
+galera = [
+    ['Ana', 20],
+    ['Bruno', 17],
+    ['Carla', 22],
+    ['Diego', 15]
+]
+
+maiores = []
+menores = []
+
+for pessoa in galera:
+    if pessoa[1] >= 18:
+        maiores.append(pessoa[0])
+    else:
+        menores.append(pessoa[0])
+
+print(f'Maiores de idade: {maiores}')
+print(f'Menores de idade: {menores}')
+```
+
+Nessa estrutura, `pessoa[0]` contém o nome e `pessoa[1]` contém a idade.
+
+### Relação com os Exercícios 84 a 89
+
+Os exercícios desta parte trabalham listas que armazenam registros e dados em diferentes níveis. Ao resolvê-los, pratique a criação e o preenchimento de listas compostas, o uso de índices externos e internos, a cópia de registros com `[:]`, a filtragem e contagem de dados e a construção de matrizes e resultados organizados.
+
+- <a href="./exe084.py">Exercício 84</a>
+- <a href="./exe085.py">Exercício 85</a>
+- <a href="./exe086.py">Exercício 86</a>
+- <a href="./exe087.py">Exercício 87</a>
+- <a href="./exe088.py">Exercício 88</a>
+- <a href="./exe089.py">Exercício 89</a>
 
 ---
 
