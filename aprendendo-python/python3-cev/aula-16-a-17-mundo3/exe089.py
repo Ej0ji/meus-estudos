@@ -14,8 +14,8 @@ print(f'{' Boletim Bimestral ':=^60}\n')
 
 # --- Inicialização de Variáveis ------------------------------------------------------------------------
 
-lista_dados_alunos = list()
-contador = int()
+lista_dados_alunos = []
+contador = 0
 
 # -------------------------------------------------------------------------------------------------------
 
@@ -24,17 +24,26 @@ contador = int()
 while True:
 
     contador += 1
-    notas_aluno = list()
-    dados_aluno = list()
-       
-    nome_aluno = str(input(f'Digite o nome do(a) {contador}º aluno(a): ')).strip().capitalize()
-    while nome_aluno.isnumeric() == True or nome_aluno == '':
-        nome_aluno = str(input(f'Digite um nome válido para o(a) {contador}º aluno(a): ')).strip().capitalize()
+    notas_aluno = []
+    dados_aluno = []
+
+    # Local de inserção de nome do aluno. Caso o valor inserido seja numérico (ex: 5.6 ou 5,6) ou vazio
+    # O usuário deverá tentar inserir um valor válido novamente, enquanto esse valor não seja nenhum daqueles.
+    nome_aluno = input(f'Digite o nome do(a) {contador}º aluno(a): ').strip().capitalize()
+
+    while nome_aluno.replace('.', '', 1).isnumeric() or nome_aluno.replace(',', '', 1).isnumeric() or nome_aluno == '':
+        nome_aluno = input(f'Digite um nome válido para o(a) {contador}º aluno(a): ').strip().capitalize()
 
     for i in range(1, 3):
+
         nota = input(f'Digite a {i}ª nota do(a) {nome_aluno}: ').strip()
-        while nota.isnumeric() == False or nota == '':
+
+        if ',' in nota:
+            nota = nota.replace(',', '.')
+
+        while nota == '' and not nota.replace('.', '', 1).isnumeric():
             nota = input(f'Valor anterior inválido. Digite a {i}ª nota do(a) {nome_aluno} corretamente: ').strip()
+
         notas_aluno.append(float(nota))
 
     print(f'\n{'=' * 60}\n')
@@ -43,7 +52,7 @@ while True:
     dados_aluno.append(notas_aluno)
     lista_dados_alunos.append(dados_aluno[:])
 
-    continuar = str(input('Deseja continuar? (S/N): ')).strip().upper()
+    continuar = input('Deseja inserir dados de mais um aluno? (S/N): ').strip().upper()
 
     if continuar == 'S':
         print(f'\n{'=' * 60}\n')
@@ -53,10 +62,13 @@ while True:
         break
     else:
         while continuar not in ('S', 'N'):
-            continuar = str(input('Digite S ou N. Deseja continuar? (S/N): ')).strip().upper()
+            continuar = input('Digite S ou N. Deseja inserir dados de mais um aluno? (S/N): ').strip().upper()
+            
         print(f'\n{'=' * 60}\n')
 
 # -------------------------------------------------------------------------------------------------------
+
+# --- Exibição de Boletim -------------------------------------------------------------------------------
 
 print(f'{' Boletim Bimestral Preenchido ':=^60}\n')
 
@@ -75,35 +87,39 @@ print(f'\n{'=' * 60}\n')
 
 # -------------------------------------------------------------------------------------------------------
 
+# --- Exibição de Nota Individual -----------------------------------------------------------------------
+
 while True:
 
-    contador += 1
-       
-    nome_aluno = str(input(f'Digite o nome do(a) {contador}º aluno(a): ')).strip().capitalize()
-    while nome_aluno.isnumeric() == True or nome_aluno == '':
-        nome_aluno = str(input(f'Digite um nome válido para o(a) {contador}º aluno(a): ')).strip().capitalize()
+    print('Deseja selecionar alguma nota individual de um aluno?')
 
-    for i in range(1, 3):
-        nota = input(f'Digite a {i}ª nota do(a) {nome_aluno}: ').strip()
-        while nota.isnumeric() == False or nota == '':
-            nota = input(f'Valor anterior inválido. Digite a {i}ª nota do(a) {nome_aluno} corretamente: ').strip()
-        notas_aluno.append(float(nota))
+    aluno_selecionado = input('Digite o número do aluno ou N para cancelar: ').strip().capitalize()
 
-    print(f'\n{'=' * 60}\n')
+    while aluno_selecionado != 'N' and not aluno_selecionado.isnumeric():
+        aluno_selecionado = input('Digite um número válido de aluno ou N para cancelar: ').strip().capitalize()
 
-    dados_aluno.append(nome_aluno)
-    dados_aluno.append(notas_aluno)
-    lista_dados_alunos.append(dados_aluno[:])
-
-    continuar = str(input('Deseja continuar? (S/N): ')).strip().upper()
-
-    if continuar == 'S':
-        print(f'\n{'=' * 60}\n')
-        continue
-    elif continuar == 'N':
+    if aluno_selecionado == 'N':
+        print('\nBoletim Encerrado!')
         print(f'\n{'=' * 60}\n')
         break
     else:
-        while continuar not in ('S', 'N'):
-            continuar = str(input('Digite S ou N. Deseja continuar? (S/N): ')).strip().upper()
+        aluno_selecionado = int(aluno_selecionado)
+        aluno_selecionado -= 1
+
+        print(f'\n|{'Nº Aluno': ^10}|', end='')
+        print(f'{'Aluno': ^20}|', end='')
+        print(f'{'Nota 1º': ^10}|', end='')
+        print(f'{'Nota 2º': ^10}|')
+        print('-' * 55)
+        print(f'|{f'{i_aluno}º': ^10}|', end='')
+        print(f'{dado_aluno[0]: ^20}|', end='')
+        print(f'{dado_aluno[1][0]: ^10}|', end='')
+        print(f'{dado_aluno[1][1]: ^10}|')
+        print('-' * 55)
+
         print(f'\n{'=' * 60}\n')
+
+# -------------------------------------------------------------------------------------------------------
+
+# Observação final do exercício: Tentei criar o máximo de contingências para exceptions.
+# Mas sem um 'try...except' é impossível conter todos os erros de execução.
