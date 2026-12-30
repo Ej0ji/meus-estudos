@@ -3,38 +3,37 @@
 
 # Testar o comando 'print()' e concatenação com dados do tipo texto e numérico utilizando o símbolo de adição '+'.
 
-print('Olá' + 'mundo') # Olá mundo
+print("Olá" + "mundo") # Olá mundo
 
 print(7 + 4) # 11
 
-print('7' + 4) # TypeError: can only concatenate str (not "int") to str
+print("7" + 4) # TypeError: can only concatenate str (not "int") to str
 
-# Testar o comando 'print()' concatenação com dados do tipo texto e numérico utilizando a vírgula.
+# Testar o comando "print()" concatenação com dados do tipo texto e numérico utilizando a vírgula.
 
-print('Olá', 'mundo') # Olá mundo
+print("Olá", "mundo") # Olá mundo
 
 print(7, 4) # 11
 
-print('7', 4) # 7 4
+print("7", 4) # 7 4
 
+# Testar variáveis - atribuição de valores padrão e pela função "input()" + visualização dos valores.
 
-# Testar variáveis - atribuição de valores padrão e pela função 'input()' + visualização dos valores.
+# Atribuir de forma padrão, valores as variáveis globais "nome", "idade" e "peso".
 
-# Atribuir de forma padrão, valores as variáveis globais 'nome', 'idade' e 'peso'.
+nome = "Eric"
 
-nome = 'Eric'
+idade = "89"
 
-idade = '89'
+peso = "69"
 
-peso = '69'
+print("Nome:", nome, "Idade:", idade, "Peso:", peso)
 
-print('Nome:', nome, 'Idade:', idade, 'Peso:', peso)
+# Atribuir utilizando função "input()", valores as variáveis globais "nome", "idade" e "peso".
 
-# Atribuir utilizando função 'input()', valores as variáveis globais 'nome', 'idade' e 'peso'.
+nome = input("Escreva seu nome: ")
 
-nome = input('Escreva seu nome: ')
+idade = input(int("Digite sua idade: "))
 
-idade = input(int('Digite sua idade: '))
-
-peso = input(float('Digite seu peso '))
+peso = input(float("Digite seu peso "))
 

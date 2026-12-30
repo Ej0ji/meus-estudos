@@ -3,8 +3,8 @@
 
 # Fazer um programa que leia o nome de uma pessoa e mostre uma mensagem de boas-vindas.
 
-nomePessoa = input('Qual é o seu nome?: ')
+nome_pessoa = input("Qual é o seu nome?: ")
 
-print('Seja bem-vindo,', nomePessoa + '!')
+print("Seja bem-vindo,", nome_pessoa + "!")
 
 # OBS: A vírgula (',') concatena o texto com o valor da variável adicionando um espaço entre ambos, já o símbolo de adição ('+') concatena sem adicionar esse espaço.
