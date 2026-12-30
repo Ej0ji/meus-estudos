@@ -3,11 +3,13 @@
 
 # Escrever um programa que converta uma temperatura digitada em °C e converta para °F.
 
-valor_graus_C = float(input('Digite o valor em graus Célsius: '))
+print("-" * 90)
+
+valor_graus_C = float(input("Digite o valor em graus Célsius: "))
 
 valor_C_para_F = (valor_graus_C * 1.8) + 32
 
-print('-' * 40)
+print("-" * 90)
 
 # A fórmula é assim devido à diferença no tamanho dos graus e no ponto de partida (zero) de cada escala.
 
@@ -26,4 +28,6 @@ print('-' * 40)
 
 # Como a escala Fahrenheit já começa no 32 quando a Celsius está no zero, você precisa somar 32 após ajustar o tamanho dos graus para corrigir esse "atraso".
 
-print('A temperatura atual em graus Célsius de {}°C, convertida para Fahrenheit, é de {:.1f}°F'.format(valor_graus_C, valor_C_para_F))
+print("A temperatura atual em graus Célsius de {}°C, convertida para Fahrenheit, é de {:.1f}°F".format(valor_graus_C, valor_C_para_F))
+
+print("-" * 90)

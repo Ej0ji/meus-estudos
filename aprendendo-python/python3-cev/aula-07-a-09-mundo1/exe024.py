@@ -3,13 +3,25 @@
 
 # Criar um programa que leia o nome de uma pessoa e identifique se ela possui "Silva" em qualquer parte do nome.
 
-nome_pessoa = input('Digite um nome de uma pessoa: ').strip()
+# --------------------------------------------------------------------------
+
+# LÓGICA
+
+# --------------------------------------------------------------------------
+
+print("-" * 35)
+
+nome_pessoa = input("Digite um nome de uma pessoa: ").strip()
 
 nome_pessoa_transformada = nome_pessoa.title()
 
-nome_contem_silva = 'Silva' in nome_pessoa_transformada
+nome_contem_silva = "Silva" in nome_pessoa_transformada
 
-print('-' * 30)
+print("-" * 35)
 
 print(nome_contem_silva)
+
+print("-" * 35)
+
+# --------------------------------------------------------------------------
 

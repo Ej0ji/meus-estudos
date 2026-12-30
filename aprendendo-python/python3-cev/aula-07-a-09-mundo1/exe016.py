@@ -9,10 +9,14 @@ from math import trunc
 
 # LÓGICA
 
-num_real = float(input('Digite um número qualquer do conjunto dos Reais: '))
+print("-" * 55)
+
+num_real = float(input("Digite um número qualquer do conjunto dos Reais: "))
 
 num_real_truncado = trunc(num_real)
 
-print('-' * 30)
+print("-" * 55)
 
-print('A porção inteira de {}, é {}.'.format(num_real, num_real_truncado))
+print("A porção inteira de {}, é {}.".format(num_real, num_real_truncado))
+
+print("-" * 55)

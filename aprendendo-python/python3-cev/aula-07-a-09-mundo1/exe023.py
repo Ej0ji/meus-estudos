@@ -3,12 +3,24 @@
 
 # Construir um script que leia o nome de uma cidade e informe se ela começa ou não com a palavra "Santo".
 
-nome_cidade = input('Digite o nome de uma cidade: ').strip()
+# --------------------------------------------------------------------------
+
+# LÓGICA
+
+# --------------------------------------------------------------------------
+
+print("-" * 70)
+
+nome_cidade = input("Digite o nome de uma cidade: ").strip()
 
 nome_cidade_transformada = nome_cidade.title()
 
-nome_comeca_com_santo = 'Santo' in nome_cidade_transformada[:(nome_cidade_transformada.find(' '))]
+nome_comeca_com_santo = "Santo" in nome_cidade_transformada[:(nome_cidade_transformada.find(" "))]
 
-print('-' * 30)
+print("-" * 70)
 
-print('A cidade com nome de {}, começa com a palavra "Santo"?: {}'.format(nome_cidade_transformada, nome_comeca_com_santo))
+print("A cidade com nome de {}, começa com a palavra 'Santo'?: {}".format(nome_cidade_transformada, nome_comeca_com_santo))
+
+print("-" * 70)
+
+# --------------------------------------------------------------------------
