@@ -5,22 +5,18 @@
 # Logo após exiba uma nova ordem dos quatro nomes.
 # DICA: Para este exercício será necessário o uso de listas
 
-# ------------------------------------------------------
+# -----------------------------------------------------------------------------
 
-# IMPORTAÇÕES
-
-# ------------------------------------------------------
+# --- IMPORTAÇÕES -------------------------------------------------------------
 
 from random import choice
 from random import shuffle
 
-# ------------------------------------------------------
-
-# LÓGICA
-
-# ------------------------------------------------------
+# --- Inicialização e Input de Dados ------------------------------------------
 
 lista_nomes = ["Eric", "Joji", "Isshiki", "Karai"]
+
+# --- Lógica de Randomização e Exibição de Dados ------------------------------
 
 print("Lista de nomes atual: {}.".format(lista_nomes))
 
@@ -28,11 +24,9 @@ nome_randomico = choice(lista_nomes)
 
 print("Nome sorteado: {}.".format(nome_randomico))
 
-# ------------------------------------------------------
-
 shuffle(lista_nomes)
 
 print("Nova ordem da lista de nomes: {}.".format(lista_nomes))
 
-# ------------------------------------------------------
+# -----------------------------------------------------------------------------
 

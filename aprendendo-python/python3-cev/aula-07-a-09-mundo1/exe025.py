@@ -4,11 +4,9 @@
 # Fazer um programa que leia uma frase e exiba quantas vezes aparece uma letra especificada pelo usuário,
 # em que posição ela aparece a primeira vez e em que posição ela surge pela última vez.
 
-# --------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
-# LÓGICA
-
-# --------------------------------------------------------------------------
+# --- Inicialização e Input de Dados ------------------------------------------
 
 print("-" * 65)
 
@@ -17,12 +15,16 @@ letra_a_ser_buscada = input("Digite uma letra para buscar dentro da frase: ").st
 
 print("-" * 65)
 
+# --- Lógica de Transformação e Análise de Dados ------------------------------
+
 frase_transformada = frase.lower()
 letra_a_ser_buscada_transformada = letra_a_ser_buscada.lower()
 
 contagem_de_letras_A = frase_transformada.count(letra_a_ser_buscada_transformada)
 primeira_letra_A = frase_transformada.find(letra_a_ser_buscada_transformada)
 ultima_letra_A = frase_transformada.rfind(letra_a_ser_buscada_transformada)
+
+# --- Exibição de Dados -------------------------------------------------------
 
 print("""A quantidade de caracteres '{}' apresentadas na frase "{}" é de {}.
 E a primeira aparição da letra é na posição {}.

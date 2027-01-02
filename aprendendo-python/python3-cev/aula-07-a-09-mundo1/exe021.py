@@ -5,17 +5,17 @@
 # e mostre o nome com todas as letras maiúsculas, com todas as minúsculas,
 # a quantidade de letras ao todo (sem contar os espaços) e quantas letras tem o primeiro nome.
 
-# --------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
-# LÓGICA
-
-# --------------------------------------------------------------------------
+# --- Inicialização e Input de Dados ------------------------------------------
 
 print("-" * 50)
 
 nome_completo = input("Digite o seu nome completo: ").strip()
 
 print("-" * 50)
+
+# --- Lógica de Transformação e Exibição de Dados -----------------------------
 
 print("Olá, {}!".format(nome_completo))
 
@@ -29,4 +29,4 @@ print("Já a quantidade de letras no primeiro nome é {}.".format(len(nome_compl
 
 print("-" * 50)
 
-# --------------------------------------------------------------------------
+# -----------------------------------------------------------------------------

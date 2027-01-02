@@ -3,11 +3,17 @@
 
 # Ler um número inteiro qualquer e mostrar na tela a sua tabuada completa.
 
+# -----------------------------------------------------------------------------
+
+# --- Inicialização e Input de Dados ------------------------------------------
+
 print("-" * 50)
 
 numero_inteiro = int(input("Digite um número inteiro para gerar sua tabuada: "))
 
 print("-" * 50)
+
+# --- Lógica de Cálculo e Exibição de Dados -----------------------------------
 
 print("O número digitado foi {}.".format(numero_inteiro))
 
@@ -16,7 +22,7 @@ numero_inteiro * 2, numero_inteiro * 3, numero_inteiro * 4, numero_inteiro * 5, 
 
 print("-" * 50)
 
-# ---- EXTRA --------------------------------------------------------------------
+# ---- EXTRA ------------------------------------------------------------------
 
 print("Apesar do curso não estar na etapa de iteradores ainda, eu me recuso em gerar uma tabuada dessa forma acima. Então aqui vai a versão usando iteradores:")
 
@@ -28,4 +34,4 @@ for i in range(1, 13):
     indice_tabuada += 1
     print("{}×{} = {}".format(indice_tabuada, numero_inteiro, (indice_tabuada * numero_inteiro)))
 
-# --------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------

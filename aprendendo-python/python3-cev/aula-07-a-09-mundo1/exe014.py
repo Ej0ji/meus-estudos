@@ -3,6 +3,10 @@
 
 # Escrever um programa que converta uma temperatura digitada em °C e converta para °F.
 
+# -----------------------------------------------------------------------------
+
+# --- Inicialização, Conversão e Input de Dados -------------------------------
+
 print("-" * 90)
 
 valor_graus_C = float(input("Digite o valor em graus Célsius: "))
@@ -28,6 +32,10 @@ print("-" * 90)
 
 # Como a escala Fahrenheit já começa no 32 quando a Celsius está no zero, você precisa somar 32 após ajustar o tamanho dos graus para corrigir esse "atraso".
 
+# --- Exibição de Dados -------------------------------------------------------
+
 print("A temperatura atual em graus Célsius de {}°C, convertida para Fahrenheit, é de {:.1f}°F".format(valor_graus_C, valor_C_para_F))
 
 print("-" * 90)
+
+# -----------------------------------------------------------------------------

@@ -3,11 +3,13 @@
 
 # Criar um programa que leia um número real qualquer inserido via teclado (ex: 6.127) e exiba na tela apenas a sua porção inteira (ex: 6). Dica: Explore as funções do módulo math.
 
-# IMPORTAÇÕES
+# -----------------------------------------------------------------------------
+
+# --- IMPORTAÇÕES -------------------------------------------------------------
 
 from math import trunc
 
-# LÓGICA
+# --- Inicialização, Conversão e Input de Dados -------------------------------
 
 print("-" * 55)
 
@@ -17,6 +19,10 @@ num_real_truncado = trunc(num_real)
 
 print("-" * 55)
 
+# --- Exibição de Dados -------------------------------------------------------
+
 print("A porção inteira de {}, é {}.".format(num_real, num_real_truncado))
 
 print("-" * 55)
+
+# -----------------------------------------------------------------------------
