@@ -3,20 +3,19 @@
 
 # Fazer um programa que leia um número qualquer e mostre o seu fatorial.
 
-# LÓGICA
+# -----------------------------------------------------------------------------
 
-# --- Inicialização e Input de Variáveis --------------------
+# --- Inicialização e Input de Dados ------------------------------------------
 
-numero_n = int(input('Digite um número qualquer para calcular o Fatorial dele: '))
-print('--' * 30)
+print("-" * 50)
+numero_n = int(input("Digite um número qualquer para calcular o Fatorial dele: "))
+print("-" * 50)
 
 flag_primeira_iteracao = numero_n
 produto = 0
 primeiro_n = 0
 
-# -----------------------------------------------------------
-
-# --- Lógica Regressiva de Fatorial -------------------------
+# --- Lógica Regressiva de Fatorial -------------------------------------------
 
 while numero_n > 1:
     if flag_primeira_iteracao == numero_n:
@@ -27,10 +26,10 @@ while numero_n > 1:
         numero_n -= 1
         produto = produto * numero_n
 
-# -----------------------------------------------------------
+# --- Saída do Resultado Fatorial ---------------------------------------------
 
-# --- Saída do Resultado Fatorial ---------------------------
+print("O produto fatorial de {} é {}.".format(primeiro_n, produto))
 
-print('O produto fatorial de {} é {}.'.format(primeiro_n, produto))
+print("-" * 50)
 
-# -----------------------------------------------------------
+# -----------------------------------------------------------------------------

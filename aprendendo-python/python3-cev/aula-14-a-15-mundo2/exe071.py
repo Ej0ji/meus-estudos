@@ -1,17 +1,21 @@
 # Exercício 71 - Aula 15
 # Utilize as aspas triplas (''' ''') ou hashtag (#) para comentar e testar cada comando linha a linha.
 
-# Criar um programa que simule o funcionamento de um caixa eletrônico. No início, pergunte ao usuário qual será o valor a ser sacado (número inteiro) e o programa vai informar quantas cédulas de cada valor serão entregues. OBS: considere que o caixa possui cédulas de R$50, R$20, R$10 e R$1.
+# Criar um programa que simule o funcionamento de um caixa eletrônico.
+# No início, pergunte ao usuário qual será o valor a ser sacado (número inteiro) e
+# o programa vai informar quantas cédulas de cada valor serão entregues.
+# OBS: considere que o caixa possui cédulas de R$50, R$20, R$10 e R$1.
 
-# LÓGICA 1 (while loop)
+# --- COM WHILE LOOP ----------------------------------------------------------
 
-# --- Inicialização e Input de Dados Globais --------------------------------
+# --- Enunciado ---------------------------------------------------------------
 
-print('==================== CAIXA ELETRÔNICO =======================\n')
+print(f"{" CAIXA ELETRÔNICO ":=^61}\n")
+
+# --- Inicialização e Input de Dados ------------------------------------------
 
 # vas = Valor a Sacar
-vas = int(input('Digite o valor que deseja sacar: R$ '))
-print('\n=============================================================')
+vas = int(input("Digite o valor que deseja sacar: R$ "))
 
 vas_de_exibicao = vas
 qtd_notas_50 = 0
@@ -19,9 +23,9 @@ qtd_notas_20 = 0
 qtd_notas_10 = 0
 qtd_notas_1 = 0
 
-# ---------------------------------------------------------------------------
+print("=" * 61)
 
-# --- Loop de Contagem de Cédulas -------------------------------------------
+# --- Loop de Contagem de Cédulas ---------------------------------------------
 
 while vas >= 50:
     vas -= 50
@@ -36,38 +40,36 @@ while vas >= 1 and vas < 10:
     vas -= 1
     qtd_notas_1 += 1
 
-# ---------------------------------------------------------------------------
-
-# --- Exibição de Resultados ------------------------------------------------
+# --- Exibição de Resultados --------------------------------------------------
         
-print(f'\nO valor de R${vas_de_exibicao} será sacado em quantidades de:')
-print(f'\n{int(qtd_notas_50)} de R$50 | {int(qtd_notas_20)} de R$20 | {int(qtd_notas_10)} de R$10 | {int(qtd_notas_1)} de R$1\n')
-print('=============================================================')
+print(f"\nO valor de R${vas_de_exibicao} será sacado em quantidades de:")
+print(f"\n{int(qtd_notas_50)} de R$50 | {int(qtd_notas_20)} de R$20 | {int(qtd_notas_10)} de R$10 | {int(qtd_notas_1)} de R$1\n")
 
-# ---------------------------------------------------------------------------
+print("=" * 61)
 
+# -----------------------------------------------------------------------------
 
-'''
-# LÓGICA 2 (for loop)
+"""
+# --- COM FOR LOOP ------------------------------------------------------------
 
-# --- Inicialização e Input de Dados Globais --------------------------------
+# --- Enunciado ---------------------------------------------------------------
 
-print('==================== CAIXA ELETRÔNICO =======================\n')
+print(f"{" CAIXA ELETRÔNICO ":=^61}\n")
+
+# --- Inicialização e Input de Dados ------------------------------------------
 
 # vas = Valor a Sacar
-vas = input('Digite o valor que deseja sacar: R$ ')
-print('\n=============================================================')
+vas = int(input("Digite o valor que deseja sacar: R$ "))
 
 comprimento_vas = len(vas)
-
 qtd_notas_50 = 0
 qtd_notas_20 = 0
 qtd_notas_10 = 0
 qtd_notas_1 = 0
 
-# ---------------------------------------------------------------------------
+print("=" * 61)
 
-# --- Loop de Contagem de Cédulas -------------------------------------------
+# --- Loop de Contagem de Cédulas ---------------------------------------------
 
 for i in range(comprimento_vas):
     decomposicao_vas = int(vas[i]) * 10 ** (comprimento_vas - (i+1))
@@ -87,13 +89,14 @@ for i in range(comprimento_vas):
     else:
         qtd_notas_1 += decomposicao_vas
 
-# ---------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
-# --- Exibição de Resultados ------------------------------------------------
+# --- Exibição de Resultados --------------------------------------------------
         
-print(f'\nO valor de R${vas} será sacado em quantidades de:')
-print(f'\n{int(qtd_notas_50)} de R$50 | {int(qtd_notas_20)} de R$20 | {int(qtd_notas_10)} de R$10 | {int(qtd_notas_1)} de R$1\n')
-print('=============================================================')
+print(f"\nO valor de R${vas} será sacado em quantidades de:")
+print(f"\n{int(qtd_notas_50)} de R$50 | {int(qtd_notas_20)} de R$20 | {int(qtd_notas_10)} de R$10 | {int(qtd_notas_1)} de R$1\n")
 
-# ---------------------------------------------------------------------------
-'''
+print("=" * 61)
+
+# -----------------------------------------------------------------------------
+"""

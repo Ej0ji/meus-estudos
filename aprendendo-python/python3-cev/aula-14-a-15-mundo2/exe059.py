@@ -13,49 +13,49 @@
 
 # [ 5 ] sair do programa
 
-# IMPORTAÇÕES
+# -----------------------------------------------------------------------------
+
+# --- IMPORTAÇÕES -------------------------------------------------------------
 
 from time import sleep
 
-# LÓGICA
+# --- Enunciado ---------------------------------------------------------------
 
-# --- Input dos Dados -----------------------------------------------------------
+print("-" * 71)
+print(" ======================== Calculadora Simples ========================")
+print("-" * 71)
 
-print('-' * 71)
-print(' ======================== Calculadora Simples ========================')
-print('-' * 71)
+# --- Inicialização e Input de Dados ------------------------------------------
 
 opcao_acao = 0
 
-valor_1 = float(input('\nDigite o valor 1: '))
+valor_1 = float(input("\nDigite o valor 1: "))
 
-valor_2 = float(input('\nDigite o valor 2: '))
+valor_2 = float(input("\nDigite o valor 2: "))
 
-# -------------------------------------------------------------------------------
-
-# --- Lógica da calculadora -----------------------------------------------------
+# --- Lógica da calculadora e Exibição de Dados -------------------------------
 
 while opcao_acao != 5:
     print()
-    print('-' * 71)
-    print(' ==== Digite o número da operação desejada entre ambos os valores ====')
-    print('-' * 71)
-    print('\n[ 1 ] somar')
-    print('\n[ 2 ] multiplicar')
-    print('\n[ 3 ] maior')
-    print('\n[ 4 ] novos valores')
-    print('\n[ 5 ] sair do programa')
+    print("-" * 71)
+    print(" ==== Digite o número da operação desejada entre ambos os valores ====")
+    print("-" * 71)
+    print("\n[ 1 ] somar")
+    print("\n[ 2 ] multiplicar")
+    print("\n[ 3 ] maior")
+    print("\n[ 4 ] novos valores")
+    print("\n[ 5 ] sair do programa")
 
-    opcao_acao = int(input('\nOpção: '))
+    opcao_acao = int(input("\nOpção: "))
 
     if opcao_acao == 1:
         resultado = valor_1 + valor_2
-        print('A soma entre o valor 1 ({}) e o valor 2 ({}) é igual a {}.'.format(valor_1, valor_2, resultado))
+        print("A soma entre o valor 1 ({}) e o valor 2 ({}) é igual a {}.".format(valor_1, valor_2, resultado))
         sleep(3)
 
     elif opcao_acao == 2:
         resultado = valor_1 * valor_2
-        print('A multiplicação entre o valor 1 ({}) e o valor 2 ({}) é igual a {}.'.format(valor_1, valor_2, resultado))
+        print("A multiplicação entre o valor 1 ({}) e o valor 2 ({}) é igual a {}.".format(valor_1, valor_2, resultado))
         sleep(3)
         
     elif opcao_acao == 3:
@@ -63,20 +63,20 @@ while opcao_acao != 5:
             resultado = valor_1
         else:
             resultado = valor_2
-        print('Entre o valor 1 ({}) e o valor 2 ({}), o maior valor é {}.'.format(valor_1, valor_2, resultado))
+        print("Entre o valor 1 ({}) e o valor 2 ({}), o maior valor é {}.".format(valor_1, valor_2, resultado))
         sleep(3)
         
     elif opcao_acao == 4:
-        print('=========== Digite os novos valores ===========')
+        print("=========== Digite os novos valores ===========")
 
-        valor_1 = float(input('\nDigite o valor 1: '))
+        valor_1 = float(input("\nDigite o valor 1: "))
 
-        valor_2 = float(input('\nDigite o valor 2: '))
+        valor_2 = float(input("\nDigite o valor 2: "))
         sleep(1)
         
     else:
         if opcao_acao != 5:
-            print('Valor inválido. Digite alguma das opções!')
+            print("Valor inválido. Digite alguma das opções!")
 
-# -------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
     
