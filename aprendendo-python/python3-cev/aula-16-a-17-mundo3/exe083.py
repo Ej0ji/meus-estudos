@@ -4,55 +4,49 @@
 # Criar um programa onde o usuário digite uma expressão qualquer que use parênteses.
 # Seu aplicativo deverá analisar se a expressão passada está com os parênteses abertos e fechados na ordem correta.
 
-# -------------------------------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
-# LÓGICA
+# --- Enunciado ---------------------------------------------------------------
 
-# -------------------------------------------------------------------------------------------------------
+print(f"{"Validador de Expressão":=^70}\n")
 
-# --- Inicialização de Variáveis ------------------------------------------------------------------------
+# --- Inicialização e Input de Dados ------------------------------------------
 
-print(f'{'Validador de Expressão':=^60}\n')
-
-expressao = input('Digite uma expressão matemática que contenha no máximo parênteses: ')
-lista_validadora_express = list()
+expressao = input("Digite uma expressão matemática que contenha no máximo parênteses: ")
+lista_validadora_express = []
 e_express_invalida = False
 iteracao = 0
 
-print(f'\n{'=' * 60}\n')
+print(f"\n{"=" * 70}\n")
 
-# -------------------------------------------------------------------------------------------------------
-
-# --- Loop Gerador de Validação de Expressão ------------------------------------------------------------
+# --- Loop Gerador de Validação de Expressão ----------------------------------
 
 for caractere in expressao:
 
     iteracao += 1
 
-    if caractere == '(':
+    if caractere == "(":
         lista_validadora_express.append(caractere)
 
-    elif caractere == ')' and iteracao == 1:
+    elif caractere == ")" and iteracao == 1:
         e_express_invalida = True
         break
 
-    elif caractere == ')':
-        if '(' in lista_validadora_express:
-            ult_parentese_aberto = lista_validadora_express.index('(')
+    elif caractere == ")":
+        if "(" in lista_validadora_express:
+            ult_parentese_aberto = lista_validadora_express.index("(")
             lista_validadora_express.pop(ult_parentese_aberto)
         else:
             e_express_invalida = True
             break
 
-# -------------------------------------------------------------------------------------------------------
-
-# --- Exibição de Resultados ----------------------------------------------------------------------------
+# --- Exibição de Resultados --------------------------------------------------
 
 if lista_validadora_express == [] and e_express_invalida == False:
-    print(f'A expressão {expressao} é matemáticamente válida.')
+    print(f"A expressão {expressao} é matemáticamente válida.")
 else:
-    print(f'A expressão {expressao} é matemáticamente inválida.')
+    print(f"A expressão {expressao} é matemáticamente inválida.")
 
-print(f'\n{'=' * 60}\n')
+print(f"\n{"=" * 70}\n")
 
-# -------------------------------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------

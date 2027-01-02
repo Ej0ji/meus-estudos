@@ -5,36 +5,28 @@
 # O programa vai perguntar quantos jogos serão gerados
 # e vai sortear 6 números entre 1 e 60 para cada jogo, cadastrando tudo em uma lista composta.
 
-# -------------------------------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
-# IMPORTAÇÕES
-
-# -------------------------------------------------------------------------------------------------------
+# --- IMPORTAÇÕES -------------------------------------------------------------
 
 from random import randint as rdint
 
-# -------------------------------------------------------------------------------------------------------
+# --- Enunciado ---------------------------------------------------------------
 
-# LÓGICA
+print(f"{" Opções de Jogos da Mega Sena ":=^58}\n")
 
-# -------------------------------------------------------------------------------------------------------
+# --- Inicialização e Input de Dados ------------------------------------------
 
-print(f'{' Opções de Jogos da Mega Sena ':=^58}\n')
+lista_jogos = []
+qtd_jogos = int(input("Quantos jogos deseja jogar?: "))
 
-# --- Inicialização de Variáveis ------------------------------------------------------------------------
+print(f"\n{"=" * 60}\n")
 
-lista_jogos = list()
-qtd_jogos = int(input('Quantos jogos deseja jogar?: '))
-
-print(f'\n{'=' * 60}\n')
-
-# -------------------------------------------------------------------------------------------------------
-
-# --- Loop de Geração de Jogos da Mega Sena -------------------------------------------------------------
+# --- Loop de Geração de Jogos da Mega Sena -----------------------------------
 
 for i in range(qtd_jogos):
 
-    jogo = list()
+    jogo = []
 
     while len(jogo) < 6:
         opcao_numero = rdint(1, 60)
@@ -46,17 +38,14 @@ for i in range(qtd_jogos):
     jogo.sort()
     lista_jogos.append(jogo[:])
 
+# --- Exibição de Resultados --------------------------------------------------
 
-# -------------------------------------------------------------------------------------------------------
-
-# --- Exibição de Resultados ----------------------------------------------------------------------------
-
-print(f'A lista de {qtd_jogos} opções de jogos possui os seguintes números:\n')
+print(f"A lista de {qtd_jogos} opções de jogos possui os seguintes números:\n")
 
 for indice, jogo in enumerate(lista_jogos, start=1):
 
-    print(f'{indice}o jogo: {jogo}')
+    print(f"{indice}o jogo: {jogo}")
 
-print(f'\n{'=' * 60}\n')
+print(f"\n{"=" * 60}\n")
 
-# -------------------------------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------

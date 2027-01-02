@@ -6,29 +6,25 @@
 # B) A soma dos valores da terceira coluna.
 # C) O maior valor da segunda linha.
 
-# -------------------------------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
-# LÓGICA
+# --- Enunciado ---------------------------------------------------------------
 
-# -------------------------------------------------------------------------------------------------------
+print(f"{" Listas Compostas para Gerar Matriz 3x3 v2 ":=^60}\n")
 
-# --- Inicialização de Variáveis ------------------------------------------------------------------------
+# --- Inicialização e Input de Dados e Cálculos da Matriz --------------------- 
 
-print(f'{' Listas Compostas para Gerar Matriz 3x3 ':=^58}\n')
-
-matriz = [list(), list(), list()]
-i_linha = int()
-total_valores_pares = int()
-total_valores_col3 = int()
-maior_valor_linha2 = int()
-
-# -------------------------------------------------------------------------------------------------------
+matriz = [[], [], []]
+i_linha = 0
+total_valores_pares = 0
+total_valores_col3 = 0
+maior_valor_linha2 = 0
 
 for linha in matriz:
 
     for i_coluna in range(3):
 
-        valor = int(input(f'Digite o valor da coordenada {i_linha, i_coluna}: '))
+        valor = int(input(f"Digite o valor da coordenada {i_linha, i_coluna}: "))
 
         if valor % 2 == 0:
             total_valores_pares += valor
@@ -42,23 +38,21 @@ for linha in matriz:
 
     i_linha += 1
 
-print(f'\n{'=' * 60}\n')
+print(f"\n{"=" * 60}\n")
 
-# -------------------------------------------------------------------------------------------------------
+# --- Exibição de Resultados --------------------------------------------------
 
-# --- Exibição de Resultados ----------------------------------------------------------------------------
-
-print('Matriz 3x3:\n')
+print("Matriz 3x3:\n")
 
 for linha in matriz:
     for item in linha:
-        print(f'[{item: ^7}]', end='')
-    print('\n')
+        print(f"[{item: ^7}]", end="")
+    print("\n")
 
-print(f'''Total de Pares na Matriz: {total_valores_pares}.\n
+print(f"""Total de Pares na Matriz: {total_valores_pares}.\n
 Total de Valores da Terceira Coluna: {total_valores_col3}.\n
-Maior Valor da Segunda Linha: {maior_valor_linha2}.''')
+Maior Valor da Segunda Linha: {maior_valor_linha2}.""")
 
-print(f'\n{'=' * 60}\n')
+print(f"\n{"=" * 60}\n")
 
-# ------------------------------------------------------------------------------------------------------- 
+# -----------------------------------------------------------------------------
