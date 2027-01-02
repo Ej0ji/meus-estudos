@@ -5,25 +5,25 @@
 # Cadastre-os diretamente em uma lista já na posição correta, sem usar sort().
 # No final, mostre a lista ordenada na tela.
 
-# -------------------------------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
-# LÓGICA
+# --- Enunciado ---------------------------------------------------------------
 
-# -------------------------------------------------------------------------------------------------------
+print(f"{" Lista de Números Ordenada ":=^60}\n")
 
-# --- Inicialização de Variáveis ------------------------------------------------------------------------
+# --- Inicialização e Input de Dados ------------------------------------------
 
-lista_numeros = list()
+# list() - Aqui eu tinha descobeto que dava pra declarar uma variável usando funções de tipo,
+# porém, o ideal é sempre declarar com literais, pois assim o valor desejado é declarado
+# De forma rápida e eficiente. (Literais = valores diretos de tipos de dados).
 
-# -------------------------------------------------------------------------------------------------------
+lista_numeros = [] # -> Forma correta 
 
-# --- Loop de Adição de Número a Lista ------------------------------------------------------------------
-
-print(f'{'Lista de Números Ordenada':=^60}\n')
+# --- Loop de Adição de Número a Lista ----------------------------------------
 
 for i in range(5):
 
-    numero = float(input(f'Digite o {i+1} número: '))
+    numero = float(input(f"Digite o {i+1} número: "))
 
     if lista_numeros == []:
         lista_numeros.append(numero)
@@ -42,14 +42,10 @@ for i in range(5):
                 lista_numeros.insert(indice_desc+1, numero)
                 break
 
-print(f'\n{'=' * 60}\n')
+# --- Exibição de Resultados --------------------------------------------------
 
-# -------------------------------------------------------------------------------------------------------
+print(f"\n{"=" * 60}\n")
+print(f"Lista Ordenada de Forma Crescente: {lista_numeros}")
+print(f"\n{"=" * 60}\n")
 
-# --- Exibição de Resultados ----------------------------------------------------------------------------
-
-print(f'Lista Ordenada de Forma Crescente: {lista_numeros}')
-
-print(f'\n{'=' * 60}\n')
-
-# -------------------------------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
