@@ -5,23 +5,19 @@
 # Se ele ultrapassar 80 km/h, mostre uma mensagem dizendo que ele foi multado.
 # A multa deve custar R$ 7,00 por cada quilômetro acima do limite estabelecido.
 
-# --------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
-# IMPORTAÇÕES
-
-# --------------------------------------------------------------------------
+# --- IMPORTAÇÕES -------------------------------------------------------------
 
 from random import randint
 
-# --------------------------------------------------------------------------
-
-# LÓGICA
-
-# --------------------------------------------------------------------------
+# --- Inicialização de Dados --------------------------------------------------
 
 velocidade_carro = randint(40, 120)
 
 velocidade_maxima_permitida = 80 #Km/h
+
+# --- Lógica de Cálculo e Exibição de Dados -----------------------------------
 
 if velocidade_carro > velocidade_maxima_permitida:
     
@@ -34,4 +30,4 @@ if velocidade_carro > velocidade_maxima_permitida:
 else:
     print("Sem Multa!")
 
-# --------------------------------------------------------------------------
+# -----------------------------------------------------------------------------

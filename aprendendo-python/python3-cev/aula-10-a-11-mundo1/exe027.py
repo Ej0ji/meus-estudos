@@ -5,19 +5,13 @@
 # Peça para o usuário tentar descobrir qual foi o número escolhido.
 # O programa deverá escrever na tela se o usuário venceu ou perdeu.
 
-# --------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
-# IMPORTAÇÕES
-
-# --------------------------------------------------------------------------
+# --- IMPORTAÇÕES -------------------------------------------------------------
 
 from random import randint
 
-# --------------------------------------------------------------------------
-
-# LÓGICA
-
-# --------------------------------------------------------------------------
+# --- Inicialização e Input de Dados ------------------------------------------
 
 print("-" * 50)
 
@@ -27,11 +21,13 @@ numero_do_usuario = int(input("Chute o número que o sistema gerou: "))
 
 print("-" * 50)
 
+# --- Lógica de Cálculo e Exibição de Dados -----------------------------------
+
 print("Parabéns, você acertou o número gerado pelo sistema!" if numero_aleatorio == numero_do_usuario else "Errou! Tente novamente!")
 
 print("-" * 50)
 
-# --------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
 
 

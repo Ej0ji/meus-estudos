@@ -3,11 +3,9 @@
 
 # Fazer um programa que leia três números e mostre qual é o maior e qual é o menor.
 
-# --------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
-#LÓGICA
-
-# --------------------------------------------------------------------------
+# --- Inicialização e Input de Dados ------------------------------------------
 
 print("-" * 55)
 
@@ -19,10 +17,12 @@ lista_numeros.append(numero)
 numero = float(input("Digite o terceiro número: "))
 lista_numeros.append(numero)
 
-print("-" * 55)
-
 maior_numero = lista_numeros[0]
 menor_numero = lista_numeros[0]
+
+print("-" * 55)
+
+# --- Lógica de Procura de Maior e Menor Valor --------------------------------
 
 # Encontra maior valor (DE FORMA BRUTA) da lista
 if lista_numeros[1] >= lista_numeros[0] and lista_numeros[1] >= lista_numeros[2]:
@@ -36,6 +36,8 @@ if lista_numeros[1] <= lista_numeros[0] and lista_numeros[1] <= lista_numeros[2]
 if lista_numeros[2] <= lista_numeros[0] and lista_numeros[2] <= lista_numeros[1]:
     menor_numero = lista_numeros[2]
 
+# --- Lógica de Cálculo e Exibição de Dados -----------------------------------
+
 if maior_numero == menor_numero:
     print("O maior número da lista é {} e o menor também é {}.".format(maior_numero, menor_numero))
 else:
@@ -43,4 +45,4 @@ else:
 
 print("-" * 55)
 
-# --------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
